@@ -1,0 +1,666 @@
+{
+ "chips": [
+  "Food & Drink\n55",
+  "Clothing\n8",
+  "Shoes\n2",
+  "Health & Beauty\n5",
+  "Home & Kitchen\n1",
+  "Electronics\n7",
+  "Toys & Sports\n2",
+  "Other\n48"
+ ],
+ "all": [
+  {
+   "name": "BSD Plaza XXI",
+   "lines": "4.5 | Movie theater · BSD Plaza, Jl. Pahlawan Seribu Sektor 4 |  | Website | "
+  },
+  {
+   "name": "Ikan Bakar Djamal Portal BSD Plaza",
+   "lines": "4.5 | Seafood restaurant · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9 PM |  | Website"
+  },
+  {
+   "name": "Millenia Outlet BSD Plaza",
+   "lines": "5.0 | Clothing store · Jl. Pahlawan Seribu No.Sektor 4 | Open · Closes 9 PM · +62 812-1862-828 |  | Website"
+  },
+  {
+   "name": "Solaria - BSD Plaza",
+   "lines": "3.9 | Restaurant · Solaria BSD Plaza Lantai Dasar, Jl. Pahlawan Seribu Sektor 4 | Open · Closes 10 PM |  | Website"
+  },
+  {
+   "name": "Point Coffee Gedhe BSD Plaza",
+   "lines": "4.7 | Coffee shop · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 10 PM |  | Website"
+  },
+  {
+   "name": "Super Indo Bumi Serpong Damai",
+   "lines": "4.3 | Supermarket · BSD Plaza, Tangerang, Bumi Serpong Damai Sektor 4 | Open · Closes 10 PM · +62 21 5371178 |  | Website"
+  },
+  {
+   "name": "KFC BSD Plaza",
+   "lines": "4.0 | Chicken restaurant · Jl. Komp. BSD Sektor IV | Fried chicken restaurant chain | Open · Closes 9 PM | "
+  },
+  {
+   "name": "Glodok Elektronik (BSD)",
+   "lines": "4.4 | Electronics store · BSD Plaza, Jl. Raya Serpong No.Kav 306 Sektor IV | Open · Closes 9 PM · +62 811-1656-299 |  | Website"
+  },
+  {
+   "name": "SATO Eat and Go - BSD Plaza",
+   "lines": "4.7 | Japanese restaurant · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 10 PM |  | Website"
+  },
+  {
+   "name": "Bubur Ayam Pak Gendut BSD Plasa",
+   "lines": "4.5 | Porridge restaurant · BSD Plaza | Closed · Opens 5 PM |  | Directions"
+  },
+  {
+   "name": "Holland Bakery BSD Plaza",
+   "lines": "4.5 | Bakery · BSD Plaza, Sektor 4, Jalan Raya Serpong, Serpong Utara | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "KURING NUSANTARA & BATACOFFEE",
+   "lines": "4.5 | Indonesian restaurant · BSD Plaza, Komplek Ruko Sektor 4. Blok RG No.1 (sebelah | Temporarily closed |  | Directions"
+  },
+  {
+   "name": "Bapao Legenda BSD Plaza",
+   "lines": "5.0 | Bakery · BSD Plaza, Jl. Pahlawan Seribu No.Sektor 4 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Johnny Andrean",
+   "lines": "3.6 | Hair salon · BSD Plaza, Jl . Pahlawan Seribu Sektor Iv No.Lt. Dasar | Open · Closes 9 PM |  | Website"
+  },
+  {
+   "name": "SPORTS STATION BSD PLAZA",
+   "lines": "4.3 | Sportswear store · BSD Plaza, Jl. Pahlawan Seribu LT. 1 #206 | Open · Closes 9 PM · +62 21 5371429 |  | Website"
+  },
+  {
+   "name": "Mie Aceh Nyohoka",
+   "lines": "4.2 | Noodle shop · Parking Area, BSD Plaza, Jl. Pahlawan Seribu Unit 3 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Mixue BSD Plaza",
+   "lines": "4.5 | Ice cream shop · BSD Plaza, Mall BSD PLAZA, Komplek BSD, Sektor IV Blok B/910, Tangerang, Lt 1 | Open · Closes 9:30 PM |  | Directions"
+  },
+  {
+   "name": "Puyo Silky Desserts - BSD Plaza",
+   "lines": "4.9 | Dessert shop · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9 PM |  | Website"
+  },
+  {
+   "name": "MR.DIY",
+   "lines": "4.4 | Home improvement store · BSD Plaza Lantai 1, Jl. Pahlawan Seribu No.Sektor 4 | Open · Closes 10 PM · +62 21 30022789 |  | Website"
+  },
+  {
+   "name": "JAMAKO Jajanan Makanan Korea",
+   "lines": "4.8 | Korean restaurant · Jl. Pahlawan Seribu No.153 |  | Directions"
+  },
+  {
+   "name": "DSE Factory Outlet - BSD Plaza",
+   "lines": "4.0 | Clothing store · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9 PM · +62 21 5371181 |  | Directions"
+  },
+  {
+   "name": "Batik Keris BSD Plaza",
+   "lines": "4.6 | Batik clothing store · BSD Plaza, Jalan Raya Serpong Sektor IV, Bumi Serpong Damai No.30 Lt Dasar | Open · Closes 10 PM · +62 21 5388259 |  | Website"
+  },
+  {
+   "name": "SOTO BETAWI MERICA (BSD)",
+   "lines": "4.2 | Restaurant · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 10 PM |  | Directions"
+  },
+  {
+   "name": "BEZA Food Court",
+   "lines": "4.2 | Food court · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 10 PM |  | Directions"
+  },
+  {
+   "name": "GTI Tiberias",
+   "lines": "4.6(25) | Christian church · BSD Plaza Lt. 1 BSD City, Serpong | Closed · Opens 11 AM Sat"
+  },
+  {
+   "name": "The Clean Bar BSD",
+   "lines": "4.0 | Laundry service · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 7 PM |  | Directions"
+  },
+  {
+   "name": "Pecel Madium",
+   "lines": "4.4 | Pecel lele restaurant · BSD Plaza, FL. 2, BSD Plaza, JL. Pahlawan Seribu, Sektor 4, Lengkong Wetan, 15322 Tangerang, Indonesia |  | Directions"
+  },
+  {
+   "name": "Ayam Goreng Pemuda Surabaya - BSD Plaza",
+   "lines": "2.3 | Chicken restaurant · BSD Plaza GF, Jl. Pahlawan Seribu No.Sektor 4 | Open · Closes 9:30 PM |  | Directions"
+  },
+  {
+   "name": "Bee Season BSD Plaza",
+   "lines": "4.7 | Children's amusement center · PMC7+736 | Open · Closes 9 AM Wed |  | Directions"
+  },
+  {
+   "name": "Saung Sunda BSD",
+   "lines": "3.6 | Sundanese restaurant · BSD Plaza, BSD City Kav 08-66, Serpong | Open · Closes 9 PM"
+  },
+  {
+   "name": "LuvWax Studio-BSD",
+   "lines": "3.8 | Nail salon · BSD Plaza, Lt Dasar | Open · Closes 7 PM |  | Directions"
+  },
+  {
+   "name": "Kedai Masakan Bali NINIK JEGEG",
+   "lines": "4.9 | Indonesian restaurant · Beza Family Food Court, BSD Plaza, Jl. Pahlawan Seribu Lt. 2 | Open · Closes 8 PM |  | Directions"
+  },
+  {
+   "name": "Soto Mie Kebon Jahe",
+   "lines": "4.4 | Soto restaurant · BEZA Foodcourt, BSD Plaza, Lt 2 | Open · Closes 9 PM"
+  },
+  {
+   "name": "Gado Gado Uleg Ibu Emi",
+   "lines": "4.9 | Betawi restaurant · BEZA Foodcourt, BSD Plaza, Lt 2 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Sate Padang Piaman Laweh",
+   "lines": "4.4 | Satay restaurant · BSD Plaza, Area Parkir BSD Plaza Serpong Utara, Jl. Pahlawan Seribu | Open · Closes 9 PM"
+  },
+  {
+   "name": "PECEL MADIUN BU LIN, BSD Plaza",
+   "lines": "4.3 | Javanese restaurant · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9:30 PM |  | Directions"
+  },
+  {
+   "name": "BAKSO SUPER Mang Wawan",
+   "lines": "4.7 | Bakso restaurant · BSD Plaza, Beza Family Court BSD City Lantai 2 Jalan Pahlawan Seribu BSD City Serpong | Open · Closes 9 PM"
+  },
+  {
+   "name": "Tin's Kitchen",
+   "lines": "5.0 | Deli · BSD PLAZA Outdoor Foodcourt Plaza Kuliner | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Rm Sari Bundo BSD Plaza",
+   "lines": "3.8 | Padang restaurant · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Mie Jowo",
+   "lines": "4.6 | Noodle shop · Beza Foodcourt, BSD Plaza, Serpong Tangerang Selatan No.10 Lt 3 | Open · Closes 10 PM"
+  },
+  {
+   "name": "Terrazone BSD Plaza",
+   "lines": "4.0 | PMC7+736"
+  },
+  {
+   "name": "BAKSO MOKO BSD Plaza",
+   "lines": "3.0 | Bakso restaurant · BSD Plaza, Jl. Pahlawan Seribu Jl. Komp. BSD No.Sektor 4 | Open · Closes 9:30 PM |  | Directions"
+  },
+  {
+   "name": "BNI",
+   "lines": "4.0(4) | ATM · BSD Plaza, Jl . Pahlawan Seribu Sektor Iv No.Lt. Dasar | Open now · +62 21 500046"
+  },
+  {
+   "name": "Kantin Solo",
+   "lines": "3.5 | Diner · BEZA Foodcourt, BSD Plaza, Lt 2 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "ALFAMART RUKO BSD SEKTOR 7",
+   "lines": "3.5 | Convenience store · Ruko BSD Sektor VII Blok RL No. 25 | Open now"
+  },
+  {
+   "name": "Steak Gojoss",
+   "lines": "3.0 | Brunch restaurant · BSD Plaza |  | Directions"
+  },
+  {
+   "name": "Warung gorengan emak",
+   "lines": "5.0 | Coffee shop · BSD Plaza, Jl. Pahlawan Seribu | Open 24 hours"
+  },
+  {
+   "name": "SATE BOJANA",
+   "lines": "4.3 | Barbecue restaurant · BSD Plaza, Jl. Pahlawan Seribu Jl. Komp. BSD No.Sektor 4 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Clinic Kencana Loka",
+   "lines": "3.7(3) | Medical clinic · Jl. Raya Serpong Sektor IV No.2C"
+  },
+  {
+   "name": "ICE BLUE CORNER",
+   "lines": "3.0 | Juice shop · BSD Plaza, Beza Family Court Lantai 2 BSD Plaza Jalan Pahlawan Seribu Serpong | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Rizki Petshop",
+   "lines": "2.7 | Pet store · Mall Itu Bsd Samping Kanan Lobby, BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 8 PM · +62 822-1391-3162"
+  },
+  {
+   "name": "Showroom ADP-MARMER & GRANIT",
+   "lines": "3.7 | Masonry supply store · BSD Plaza, no.11, Jl. Pahlawan Seribu | Temporarily closed"
+  },
+  {
+   "name": "Vanessa Arloji & Aksesoris",
+   "lines": "2.0 | Watch store · PMC7+43Q | Open · Closes 9:30 PM |  | Directions"
+  },
+  {
+   "name": "POTR AM BARBER BSD PLAZA",
+   "lines": "4.0 | Hair salon · BSD Plaza"
+  },
+  {
+   "name": "Shihlin BSD PLAZA",
+   "lines": "3.7 | Chicken restaurant · PMC7+347 | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Pukis & Bikang",
+   "lines": "5.0 | Hawker stall · Parking Area, BSD Plaza, Jl. Pahlawan Seribu Unit 2 | Open · Closes 10 PM"
+  },
+  {
+   "name": "Money Changer CNA",
+   "lines": "5.0 | Money order service · Jl. Raya Serpong Sektor IV | Open · Closes 8 PM |  | Directions"
+  },
+  {
+   "name": "Sewa mobil box / bleadvan",
+   "lines": "5.0 | Courier service · BSD Plaza, Jl. Pahlawan Seribu | Open 24 hours · +62 859-3137-1040"
+  },
+  {
+   "name": "Allma cell",
+   "lines": "4.0 | Cell phone store · BSD Plaza ITC BSD Lantai Dasar Blok D6.2, JL. Pahlawan Seribu, Serpong | +62 857-7411-4204"
+  },
+  {
+   "name": "Laoyoo BSD Plaza",
+   "lines": "5.0 | Fast food restaurant · PMC7+557, Jl. Pahlawan Seribu"
+  },
+  {
+   "name": "Valino",
+   "lines": "2.0 | Clothing store · BSD Plaza, Lt Dasar | Open · Closes 9 PM · +62 812-8081-2895"
+  },
+  {
+   "name": "Re.juve BSD Plaza",
+   "lines": "5.0 | Juice shop · Jl. Pahlawan Seribu No.Sektor 4 Ground Floor | Open · Closes 10 PM"
+  },
+  {
+   "name": "Tenjo Green Paradise",
+   "lines": "4.0 | Property management company · BSD Plaza, Ruko Sektor 4 BSD, Jl. Pahlawan Seribu Blk RF 29 | Open · Closes 5:30 PM"
+  },
+  {
+   "name": "RUMANIA Cakes&Cookies",
+   "lines": "5.0 | Cake shop · Residence One, Jl. Jade 6 No.39 | Open · Closes 5:30 PM |  | Directions"
+  },
+  {
+   "name": "DG allmacell",
+   "lines": "1.0 | Electronics store · BSD Plaza, Jl. Pahlawan Seribu"
+  },
+  {
+   "name": "Arnold Palmer",
+   "lines": "4.0 | Clothing store · BSD Plaza, Lt Dasar | Open · Closes 9 PM · +62 21 5380565"
+  },
+  {
+   "name": "Van Heusen",
+   "lines": "5.0 | Clothing store · BSD Plaza, Lt Dasar | Open · Closes 9 PM · +62 21 5380565"
+  },
+  {
+   "name": "Pandu Siwi Sentosa. PT",
+   "lines": "3.0 | Freight forwarding service · Jl. Pahlawan Seribu Ruko CBD Bidex Blk. H No.18 | +62 21 53164355"
+  },
+  {
+   "name": "Bakmi Jowo",
+   "lines": "5.0 | Noodle shop · BSD Plaza, Jl. Pahlawan Seribu Jl. Sektor Raya No.4 Lt 2 | Open · Closes 9 PM"
+  },
+  {
+   "name": "My Password Store",
+   "lines": "3.0 | Courier service · Teraskota Entertaiment Center Main Entrace 1st Floor, JL. Pahlawan Seribu, No. I-02, CBD Lot VIIB | Open now · +62 21 29915758"
+  },
+  {
+   "name": "DGK27",
+   "lines": "5.0 | Housing complex · Jl. G. Merapi L No.4"
+  },
+  {
+   "name": "Rumah Kredit Indonesia",
+   "lines": "1.0 | Insurance agency · BSD Plaza, Ruko Golden Boulevard, JL. Pahlawan Seribu, Blok Q, No. 48 | Open now"
+  },
+  {
+   "name": "Tukang Buat Taman",
+   "lines": "5.0 | Florist · BSD Plaza, Pusat Tanaman Hias BSD City, Serpong, Kav. 17-18 (Komplek Taman Tekno) | Open · Closes 6 PM · +62 21 93445259"
+  },
+  {
+   "name": "INKOS Indonesia",
+   "lines": "5.0 | Education center · Komplek, BSD Plaza, Ruko Bumi Seprong Damai Sector IV, sebelah Blk RG no. 1 | Open · Closes 6 PM"
+  },
+  {
+   "name": "Axa Mandiri Insurance",
+   "lines": "5.0 | Insurance agency · BSD Plaza, Ruko ITC BSD No.17, JL. Pahlawan Seribu, Serpong | Open now"
+  },
+  {
+   "name": "Warung Betawi",
+   "lines": "4.0 | Betawi restaurant · BEZA Foodcourt, BSD Plaza, Lt 2 | Open · Closes 10 PM"
+  },
+  {
+   "name": "Smti Coal Minerals",
+   "lines": "5.0 | Building materials store · BSD Plaza, JL. Nusaloka, Sektor 14, 5, BSD City | Open · Closes 5 PM · +62 817-6560-154"
+  },
+  {
+   "name": "Assurich",
+   "lines": "5.0 | Engineer · Ruko Golden Boulevard, Blok C no.16, JL. Pahlawan Seribu, Buaran Lengkong Karya BSD City |  | Directions"
+  },
+  {
+   "name": "Eunoia Sandal BSD Plaza",
+   "lines": "5.0 | Store · BSD Plaza, Jl. Pahlawan Seribu No.Sektor 4 | Open · Closes 9:30 PM"
+  },
+  {
+   "name": "Pecel lele Blakasuta wong kebumèn",
+   "lines": "4.0(1) | Soup kitchen · PMJC+MFQ, Jl. Jelupang Raya"
+  },
+  {
+   "name": "Putri dental house BSD",
+   "lines": "5.0 | Doctor · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 8 PM |  | Directions"
+  },
+  {
+   "name": "Soto Kudus Bintaro",
+   "lines": "5.0 | Soto ayam restaurant · BSD Plaza | Open · Closes 9 PM"
+  },
+  {
+   "name": "The Planet Futsal (Serpong)",
+   "lines": "1.0 | Game store · BSD Plaza, Jl. Raya Serpong Km 7 Serpong Serpong Tangerang Selatan Banten | Open · Closes 9 PM · +62 21 5398234"
+  },
+  {
+   "name": "Medipro Mandiri. PT",
+   "lines": "5.0 | Ruko BSD Sektor 7, Jl. Pahlawan Seribu Blok RK No. 14 | Open · Closes 5 PM"
+  },
+  {
+   "name": "ATM - BSD PLAZA",
+   "lines": "5.0(1) | ATM · BSD Plaza, Jl. Pahlawan Seribu | Open now · +62 21 14017"
+  },
+  {
+   "name": "Ichiyo crepes",
+   "lines": "No reviews | Creperie · BSD Plaza | Open · Closes 9 PM |  | Directions"
+  },
+  {
+   "name": "Hari Bahtera Utama",
+   "lines": "No reviews | Jl. Gn. Merbabu Blok J No.3, RT.4/RW.1"
+  },
+  {
+   "name": "JK TEA&BUBBLE DRINK GALLERY",
+   "lines": "No reviews | Bubble tea store · BSD PLAZA, Hall, BSD Plaza, Jl. Pahlawan Seribu Lt Dasar | Open · Closes 9 PM"
+  },
+  {
+   "name": "Inti Idola Anugerah",
+   "lines": "No reviews | BSD Plaza, Jl. Pahlawan Seribu Banten"
+  },
+  {
+   "name": "Hawai",
+   "lines": "No reviews | Dessert shop · BSD Plaza, Lt Dasar | Open · Closes 9 PM"
+  },
+  {
+   "name": "ATM bank bjb Alfamidi Jl. Raya Sukahati",
+   "lines": "No reviews | Bank · Atm Alfamidi, BSD Plaza, Jl. Raya Sukahati | Open 24 hours · +62 21 80631232"
+  },
+  {
+   "name": "Charmant",
+   "lines": "No reviews | Holiday apartment · BSD Plaza, Jl. Raya Serpong%2C Sektor IV Lengkong Wetan Serpong Tangerang Selatan Banten"
+  },
+  {
+   "name": "Akar Daya Communication",
+   "lines": "No reviews | Cell phone store · BSD Plaza, Jl. Pahlawan Seribu | +62 21 5371173"
+  },
+  {
+   "name": "Carol",
+   "lines": "No reviews | Florist · BSD Plaza, Jl . Pahlawan Seribu Sektor Iv No.Lt. Dasar | Open · Closes 7:30 PM"
+  },
+  {
+   "name": "Jasa angkutan barang dalam dan luar kota",
+   "lines": "No reviews | Freight forwarding service · BSD Plaza, Jl. Pahlawan Seribu | Open 24 hours · +62 859-3137-1040"
+  },
+  {
+   "name": "Get Smart",
+   "lines": "No reviews | BSD Plaza, Ruko Sentra Gading Serpong Bl SG-1%2F35 Serpong Serpong Tangerang Banten"
+  },
+  {
+   "name": "BII",
+   "lines": "No reviews | ATM · FL. GF, BSD Plaza, JL. Pahlawan Seribu, Sektor 4, Lengkong Wetan, 15322 Tangerang, Indonesia | +62 21 500611"
+  },
+  {
+   "name": "Berto Gelato & Coffee",
+   "lines": "No reviews | Cafe · Jl. Pahlawan Seribu No.5 | Open · Closes 10 PM"
+  },
+  {
+   "name": "Fando's Ice Cream",
+   "lines": "No reviews | Ice cream shop · BSD Plaza, Lt 1 | Open · Closes 9 PM"
+  },
+  {
+   "name": "Situs Seo - Situs Jasa Seo",
+   "lines": "No reviews | Corporate office · BSD Plaza, Jl. Pahlawan Seribu | Open 24 hours"
+  },
+  {
+   "name": "Esta Corporations",
+   "lines": "No reviews | Construction company · BSD Plaza, BLOK A-11 JALAN PAHLAWAN SERIBU, Bumi Serpong Damai | Open now"
+  },
+  {
+   "name": "Toekang Keboen",
+   "lines": "No reviews | BSD Plaza, Pusat Tanaman Hias BSD City Kav. 16 - 18%2C Serpong Tangerang Selatan - 15322 Serpong Serpong Tangerang Selatan Banten"
+  },
+  {
+   "name": "Alvin Jaya. CV",
+   "lines": "No reviews | Cell phone store · Komplek BSD Blok I-3/3 Sektor XIV, Tangerang | Open now · +62 21 70285435"
+  },
+  {
+   "name": "KEDAI JR Khas Jawa Timur",
+   "lines": "No reviews | Javanese restaurant · BSD Plaza, Beza Family Court BSD Plaza Lantai 2 Jalan Pahlaan Seribu BSD City Serpong | Open · Closes 9 PM"
+  },
+  {
+   "name": "pindang bandeng ama",
+   "lines": "No reviews | Indonesian restaurant · BSD Plaza, Jl. Pahlawan Seribu, Lengkong Wetan, Serpong Sub-District, South Tangerang City, Banten 15310 | Open · Closes 8:30 PM |  | Directions"
+  },
+  {
+   "name": "Omah Mbuh",
+   "lines": "No reviews | Nasi goreng restaurant · BEZA Foodcourt, BSD Plaza, Lt 2 | Open · Closes 8:30 PM"
+  },
+  {
+   "name": "Pempek Krucil BSD Plaza",
+   "lines": "No reviews | Indonesian restaurant · Outdoor Foodcourt Plaza Kuliner, BSD Plaza"
+  },
+  {
+   "name": "Bumi Satu Telecommunication",
+   "lines": "No reviews | BSD Plaza Sektor IV, Ground Floor, JL. Raya Serpong, Tangerang, 15310 | Open · Closes 9 PM"
+  },
+  {
+   "name": "Pujasera War G",
+   "lines": "No reviews | Food court · Parking Area, BSD Plaza, Jl. Pahlawan Seribu Unit 10 | Open · Closes 9 PM"
+  },
+  {
+   "name": "Junior Toys",
+   "lines": "No reviews | Toy store · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 9 PM · +62 21 5373353"
+  },
+  {
+   "name": "Green Emerald",
+   "lines": "No reviews | Real estate developer · BSD Plaza, Ruko Sektor 4 BSD, Jl. Pahlawan Seribu Blk RF 29"
+  },
+  {
+   "name": "Cv.Escol Teguh Jaya",
+   "lines": "No reviews | Corporate office · Mall juction Bsd, Jl. Pahlawan Seribu B3 No 5 | Open · Closes 5 PM"
+  },
+  {
+   "name": "Cindy Gift Shop",
+   "lines": "No reviews | Gift shop · BSD Plaza, Jl. Pahlawan Seribu | Open · Closes 8 PM · +62 21 5371427"
+  },
+  {
+   "name": "Am'ma Tours & Travel",
+   "lines": "No reviews | Travel agency · BSD Plaza, Jl. Pahlawan Seribu Lt. 1 | Open now"
+  },
+  {
+   "name": "ATM Bank Danamon TANGERANG BSD PLAZA SERPONG",
+   "lines": "No reviews | Bank · JL. RAYA SERPONG SEKTOR 4 BCD | Open 24 hours · +62 1 500 090"
+  },
+  {
+   "name": "Gado Gado Shop",
+   "lines": "No reviews | Betawi restaurant · BSD Plaza, Jl. Pahlawan Seribu Sektor IV | Open · Closes 5 PM"
+  },
+  {
+   "name": "Fladeo",
+   "lines": "No reviews | Shoe store · Mall BSD 2nd Floor Blok A No. 7 B, JL. Pahlawan Seribu | Open · Closes 6 PM · +62 21 93517907"
+  },
+  {
+   "name": "Adhi Nugraha",
+   "lines": "No reviews | Shoe store · BSD Plaza, ITC BSD Lantai Dasar Blok D6 No.2, JL. Pahlawan Seribu, Serpong | Open · Closes 9 PM · +62 878-8531-0879"
+  },
+  {
+   "name": "Pide Turkish Pizza Pahlawan Seribu",
+   "lines": "No reviews | Business park · Jl pagelaran Seribu No.sektor 4"
+  },
+  {
+   "name": "Finco Baby & Kids",
+   "lines": "No reviews | Baby store · BSD Plaza, BSD Plaza Sektor IV 1st Floor, JL. Pahlawan Seribu, Serpong | Open · Closes 8:10 PM · +62 21 5371181"
+  },
+  {
+   "name": "Corner Stone Commodities & Resources",
+   "lines": "No reviews | BSD Plaza, Jl. Pahlawan Seribu Jl. Komp. BSD"
+  },
+  {
+   "name": "Era Matahari. PT",
+   "lines": "No reviews | Property management company · BSD Plaza, BSD Plaza Bl RP/99 Sektor VII, Pekanbaru, 15310"
+  },
+  {
+   "name": "Loony",
+   "lines": "No reviews | Teraskota Entertaiment Center Main Entrace 1st Floor, JL. Pahlawan Seribu, No. I-16, CBD Lot VIIB"
+  },
+  {
+   "name": "Mooncell",
+   "lines": "No reviews | Electronics store · BSD Plaza | Open · Closes 4 PM"
+  },
+  {
+   "name": "Outlet starphone",
+   "lines": "No reviews | Electronics store · Jl. Raya Serpong No.36 | +62 823-2692-1896"
+  },
+  {
+   "name": "Mega Putra",
+   "lines": "No reviews | BSD Plaza, Komplek BSD Sktr I-1, Blok RF-3/1-2, Serpong"
+  },
+  {
+   "name": "Victory Raya. UD",
+   "lines": "No reviews | Car repair and maintenance service · BSD Plaza, Komplek BSD No.910 Sektor IV Blok B | Open · Closes 10 PM"
+  }
+ ],
+ "Food & Drink": [
+  "Ikan Bakar Djamal Portal BSD Plaza",
+  "Solaria - BSD Plaza",
+  "Point Coffee Gedhe BSD Plaza",
+  "Super Indo Bumi Serpong Damai",
+  "KFC BSD Plaza",
+  "SATO Eat and Go - BSD Plaza",
+  "Bubur Ayam Pak Gendut BSD Plasa",
+  "Holland Bakery BSD Plaza",
+  "KURING NUSANTARA & BATACOFFEE",
+  "Bapao Legenda BSD Plaza",
+  "Mie Aceh Nyohoka",
+  "Mixue BSD Plaza",
+  "Puyo Silky Desserts - BSD Plaza",
+  "JAMAKO Jajanan Makanan Korea",
+  "SOTO BETAWI MERICA (BSD)",
+  "BEZA Food Court",
+  "Pecel Madium",
+  "Ayam Goreng Pemuda Surabaya - BSD Plaza",
+  "Saung Sunda BSD",
+  "Kedai Masakan Bali NINIK JEGEG",
+  "Soto Mie Kebon Jahe",
+  "Gado Gado Uleg Ibu Emi",
+  "Sate Padang Piaman Laweh",
+  "PECEL MADIUN BU LIN, BSD Plaza",
+  "BAKSO SUPER Mang Wawan",
+  "Tin's Kitchen",
+  "Rm Sari Bundo BSD Plaza",
+  "Mie Jowo",
+  "BAKSO MOKO BSD Plaza",
+  "Kantin Solo",
+  "ALFAMART RUKO BSD SEKTOR 7",
+  "Steak Gojoss",
+  "Warung gorengan emak",
+  "SATE BOJANA",
+  "ICE BLUE CORNER",
+  "Shihlin BSD PLAZA",
+  "Pukis & Bikang",
+  "Laoyoo BSD Plaza",
+  "Re.juve BSD Plaza",
+  "RUMANIA Cakes&Cookies",
+  "Bakmi Jowo",
+  "Warung Betawi",
+  "Pecel lele Blakasuta wong kebumèn",
+  "Soto Kudus Bintaro",
+  "Ichiyo crepes",
+  "JK TEA&BUBBLE DRINK GALLERY",
+  "Hawai",
+  "Berto Gelato & Coffee",
+  "Fando's Ice Cream",
+  "KEDAI JR Khas Jawa Timur",
+  "pindang bandeng ama",
+  "Omah Mbuh",
+  "Pempek Krucil BSD Plaza",
+  "Pujasera War G",
+  "Gado Gado Shop"
+ ],
+ "Clothing": [
+  "Millenia Outlet BSD Plaza",
+  "SPORTS STATION BSD PLAZA",
+  "DSE Factory Outlet - BSD Plaza",
+  "Batik Keris BSD Plaza",
+  "Valino",
+  "Arnold Palmer",
+  "Van Heusen",
+  "Finco Baby & Kids"
+ ],
+ "Shoes": [
+  "Fladeo",
+  "Adhi Nugraha"
+ ],
+ "Health & Beauty": [
+  "Johnny Andrean",
+  "LuvWax Studio-BSD",
+  "Clinic Kencana Loka",
+  "POTR AM BARBER BSD PLAZA",
+  "Putri dental house BSD"
+ ],
+ "Home & Kitchen": [
+  "MR.DIY"
+ ],
+ "Electronics": [
+  "Glodok Elektronik (BSD)",
+  "Allma cell",
+  "DG allmacell",
+  "Akar Daya Communication",
+  "Alvin Jaya. CV",
+  "Mooncell",
+  "Outlet starphone"
+ ],
+ "Toys & Sports": [
+  "SPORTS STATION BSD PLAZA",
+  "Junior Toys"
+ ],
+ "Other": [
+  "BSD Plaza XXI",
+  "GTI Tiberias",
+  "The Clean Bar BSD",
+  "Bee Season BSD Plaza",
+  "Terrazone BSD Plaza",
+  "BNI",
+  "Rizki Petshop",
+  "Showroom ADP-MARMER & GRANIT",
+  "Vanessa Arloji & Aksesoris",
+  "Money Changer CNA",
+  "Sewa mobil box / bleadvan",
+  "Tenjo Green Paradise",
+  "Pandu Siwi Sentosa. PT",
+  "My Password Store",
+  "DGK27",
+  "Rumah Kredit Indonesia",
+  "Tukang Buat Taman",
+  "INKOS Indonesia",
+  "Axa Mandiri Insurance",
+  "Smti Coal Minerals",
+  "Assurich",
+  "Eunoia Sandal BSD Plaza",
+  "The Planet Futsal (Serpong)",
+  "Medipro Mandiri. PT",
+  "ATM - BSD PLAZA",
+  "Hari Bahtera Utama",
+  "Inti Idola Anugerah",
+  "ATM bank bjb Alfamidi Jl. Raya Sukahati",
+  "Charmant",
+  "Carol",
+  "Jasa angkutan barang dalam dan luar kota",
+  "Get Smart",
+  "BII",
+  "Situs Seo - Situs Jasa Seo",
+  "Esta Corporations",
+  "Toekang Keboen",
+  "Bumi Satu Telecommunication",
+  "Green Emerald",
+  "Cv.Escol Teguh Jaya",
+  "Cindy Gift Shop",
+  "Am'ma Tours & Travel",
+  "ATM Bank Danamon TANGERANG BSD PLAZA SERPONG",
+  "Pide Turkish Pizza Pahlawan Seribu",
+  "Corner Stone Commodities & Resources",
+  "Era Matahari. PT",
+  "Loony",
+  "Mega Putra",
+  "Victory Raya. UD"
+ ]
+}

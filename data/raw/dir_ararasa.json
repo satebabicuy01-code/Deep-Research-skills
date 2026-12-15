@@ -1,0 +1,75 @@
+{
+ "chips": [
+  "Food & Drink\n4",
+  "Health & Beauty\n4",
+  "Other\n4"
+ ],
+ "all": [
+  {
+   "name": "Burger King Ararasa",
+   "lines": "4.8 | Fast food restaurant · Mall Ararasa BSD, Jl. Raya Utama BSD Lot 9 - 11 Unit GA GB, Jl. BSD Raya Utama No.12 Lt. 2 | Fast-food chain for grilled burgers | Open 24 hours | "
+  },
+  {
+   "name": "Chien Khang Thang Thai Reflexiology Ararasa",
+   "lines": "4.7 | Massage spa · PJ9P+4X6 Mall Ararasa BSD, Jl. BSD Raya Utama No.12 Lt. 2 | Open · Closes 9 PM |  | Website"
+  },
+  {
+   "name": "HokBen Ararasa",
+   "lines": "4.2 | Fast food restaurant · Ruko Northridge Business Center, Mall Ararasa BSD, Jl. BSD Raya Utama | Open · Closes 12 AM |  | Website"
+  },
+  {
+   "name": "Apotek Glow+24",
+   "lines": "4.9(334) | Pharmacy · Mall ararasa BSD, Lantai dasar Unit GC | Open · Closes 12 AM · +62 813-2435-4180"
+  },
+  {
+   "name": "Show Time Karaoke & Lounge BSD",
+   "lines": "4.4 | Video karaoke · Mall Ararasa BSD, Jl. BSD Raya Utama No.12 Lt. 2 | Open · Closes 2 AM |  | Directions"
+  },
+  {
+   "name": "Nail Art House BSD",
+   "lines": "5.0 | Cosmetics store · Apotek Glow+24, Mall ararasa BSD, Lantai dasar Unit GC | Open · Closes 11 PM · +62 877-1800-1188 |  | Directions"
+  },
+  {
+   "name": "Do Batter! Ararasa BSD",
+   "lines": "4.9 | Dessert shop · Jl. BSD Raya Utama No.12 | Open · Closes 9 PM |  | Website"
+  },
+  {
+   "name": "AMPM Dance Studio",
+   "lines": "4.9 | Dance hall · Ararasa BSD, Jl. BSD Raya Utama Lt. 1 | Open · Closes 10 PM |  | Website"
+  },
+  {
+   "name": "The Better Bagel",
+   "lines": "4.6 | Bakery · Mall Ararasa BSD, Lantai Unit GC | Open · Closes 10 PM |  | Directions"
+  },
+  {
+   "name": "Musholla Al Ikhlas - Ararasa",
+   "lines": "5.0(2) | Mosque · Bsd City, Green Office Park Jalan BSD"
+  },
+  {
+   "name": "Samurai Kids BSD | Best Kids Martial Art ( Beladiri Anak Karate & Sports Chanbara)",
+   "lines": "No reviews | Martial arts school · Starlights Academy, Mall Ararasa BSD, Jl. BSD Raya Utama lt.2 | Open · Closes 7 PM"
+  },
+  {
+   "name": "Starlights Academy",
+   "lines": "No reviews | Ballet school · Mall Ararasa BSD, Jl. BSD Raya Utama No.12 Lt. 2 | Open · Closes 8 PM |  | Directions"
+  }
+ ],
+ "Food & Drink": [
+  "Burger King Ararasa",
+  "HokBen Ararasa",
+  "Do Batter! Ararasa BSD",
+  "The Better Bagel"
+ ],
+ "Health & Beauty": [
+  "Chien Khang Thang Thai Reflexiology Ararasa",
+  "Apotek Glow+24",
+  "Nail Art House BSD",
+  "Samurai Kids BSD | Best Kids Martial Art ( Beladiri Anak Karate & Sports Chanbara)"
+ ],
+ "Other": [
+  "Show Time Karaoke & Lounge BSD",
+  "AMPM Dance Studio",
+  "Musholla Al Ikhlas - Ararasa",
+  "Starlights Academy"
+ ]
+}

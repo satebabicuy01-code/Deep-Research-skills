@@ -1,0 +1,330 @@
+[
+ {
+  "brand": "AZKO",
+  "name": "AZKO QBig BSD",
+  "d_bsdplaza": 2.8,
+  "d_ararasa": 0.42,
+  "rating": "4.7",
+  "lat": -6.2859171,
+  "lng": 106.6382801,
+  "info": "AZKO QBig BSD | 4.7 | Home improvement store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama No.03-05 Blk H/G | S"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Graha Raya Silktown",
+  "d_bsdplaza": 4.31,
+  "d_ararasa": 5.64,
+  "rating": "4.9",
+  "lat": -6.2408921,
+  "lng": 106.6667704,
+  "info": "AZKO Graha Raya Silktown | 4.9 | Home improvement store \u00b7 Jl. Boulevard Graha Raya No.1 | "
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Bintaro Jombang",
+  "d_bsdplaza": 4.5,
+  "d_ararasa": 7.25,
+  "rating": "4.9",
+  "lat": -6.2871962,
+  "lng": 106.7027127,
+  "info": "AZKO Bintaro Jombang | 4.9 | Home improvement store \u00b7 Ruko bintaro baru, Jl. Jombang Raya "
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Rawa Buntu",
+  "d_bsdplaza": 5.28,
+  "d_ararasa": 6.75,
+  "rating": "4.9",
+  "lat": -6.3222326,
+  "lng": 106.6833015,
+  "info": "AZKO Rawa Buntu | 4.9 | Home improvement store \u00b7 Jl. Raya Rawa Buntu No.70 | Open \u00b7 Closes"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Living World Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.59,
+  "rating": "4.7",
+  "lat": -6.2443935,
+  "lng": 106.6538471,
+  "info": "AZKO Living World Alam Sutera | 4.7 | Home improvement store \u00b7 \ue934 \u00b7 Alam Sutera Boulevard K"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Paramount Serpong",
+  "d_bsdplaza": 5.78,
+  "d_ararasa": 4.98,
+  "rating": "4.6",
+  "lat": -6.2378685,
+  "lng": 106.6313396,
+  "info": "AZKO Paramount Serpong | 4.6 | Home improvement store \u00b7 \ue934 \u00b7 Paramount Serpong, Raya & No.2"
+ },
+ {
+  "brand": "AZKO",
+  "name": "Chatime Azko Rawa Buntu",
+  "d_bsdplaza": 5.29,
+  "d_ararasa": 6.77,
+  "rating": "4.6",
+  "lat": -6.3224115,
+  "lng": 106.6832904,
+  "info": "Chatime Azko Rawa Buntu | 4.6 | Bubble tea store \u00b7 Jl. Raya Viktor Bsd No.70 | Open \u00b7 Clos"
+ },
+ {
+  "brand": "Ace_Hardware",
+  "name": "ACE Hardware \u00c6ON MALL BSD City",
+  "d_bsdplaza": 3.61,
+  "d_ararasa": 2.57,
+  "rating": "4.8",
+  "lat": -6.3048003,
+  "lng": 106.6423868,
+  "info": "ACE Hardware \u00c6ON MALL BSD City | 4.8 | Hardware store \u00b7 MJVV+J5F \u00c6ON Mall BSD City | Open "
+ },
+ {
+  "brand": "Ataru",
+  "name": "ATARU QBIG BSD City",
+  "d_bsdplaza": 2.93,
+  "d_ararasa": 0.42,
+  "rating": "4.6",
+  "lat": -6.2860556,
+  "lng": 106.637133,
+  "info": "ATARU QBIG BSD City | 4.6 | Shopping mall \u00b7 PJ7P+HVC | Open \u00b7 Closes 10\u202fPM \u00b7 +62 858-1402-"
+ },
+ {
+  "brand": "Ataru",
+  "name": "Ataru Living World Alam Sutera",
+  "d_bsdplaza": 4.09,
+  "d_ararasa": 4.62,
+  "rating": "4.9",
+  "lat": -6.243845,
+  "lng": 106.653218,
+  "info": "Ataru Living World Alam Sutera | 4.9 | Home goods store \u00b7 ALAM SUTERA, Jl. Alam Sutera Bou"
+ },
+ {
+  "brand": "Courts",
+  "name": "COURTS Pusat Elektronik dan Furnitur Gading Serpong",
+  "d_bsdplaza": 5.39,
+  "d_ararasa": 4.22,
+  "rating": "5.0",
+  "lat": -6.2454158,
+  "lng": 106.6280501,
+  "info": "COURTS Pusat Elektronik dan Furnitur Gading Serpong | 5.0 | Electronics store \u00b7 \ue934 \u00b7 Ruko G"
+ },
+ {
+  "brand": "Courts",
+  "name": "COURTS Megastore BSD",
+  "d_bsdplaza": 2.77,
+  "d_ararasa": 0.5,
+  "rating": "4.2",
+  "lat": -6.286508,
+  "lng": 106.638703,
+  "info": "COURTS Megastore BSD | 4.2 | Electronics store \u00b7 \ue934 \u00b7 Jl BSD Raya Utama, Blok G-03, Lengkon"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Tangerang Selatan",
+  "d_bsdplaza": 4.55,
+  "d_ararasa": 4.84,
+  "rating": "4.5",
+  "lat": -6.2405921,
+  "lng": 106.6497611,
+  "info": "Depo Bangunan Tangerang Selatan | 4.5 | Hardware store \u00b7 \ue934 \u00b7 Jl. Raya Serpong No.KM.2 | Op"
+ },
+ {
+  "brand": "Eye_Soul",
+  "name": "Optik EYE SOUL QBIG",
+  "d_bsdplaza": 2.8,
+  "d_ararasa": 0.47,
+  "rating": "4.9",
+  "lat": -6.2863668,
+  "lng": 106.6384192,
+  "info": "Optik EYE SOUL QBIG | 4.9 | Optician \u00b7 Jl. BSD Boulevard Utara No.33 | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "IKEA",
+  "name": "IKEA Pick up point BSD",
+  "d_bsdplaza": 3.53,
+  "d_ararasa": 5.71,
+  "rating": "4.8",
+  "lat": -6.3023573,
+  "lng": 106.6848334,
+  "info": "IKEA Pick up point BSD | 4.8 | Furniture store \u00b7 Ruko Barcelona, Jl. Letnan Sutopo | Open "
+ },
+ {
+  "brand": "Informa",
+  "name": "INFORMA QBIG BSD",
+  "d_bsdplaza": 2.76,
+  "d_ararasa": 0.31,
+  "rating": "4.7",
+  "lat": -6.284839,
+  "lng": 106.6383977,
+  "info": "INFORMA QBIG BSD | 4.7 | Furniture store \u00b7 \ue934 \u00b7 QBIG BSD Jl. Lengkong kulon, pagedangan, Jl"
+ },
+ {
+  "brand": "Informa",
+  "name": "INFORMA - LIVING WORLD ALAM SUTERA",
+  "d_bsdplaza": 4.05,
+  "d_ararasa": 4.6,
+  "rating": "4.7",
+  "lat": -6.2441963,
+  "lng": 106.6534603,
+  "info": "INFORMA - LIVING WORLD ALAM SUTERA | 4.7 | Furniture store \u00b7 \ue934 \u00b7 Living World Alam Sutera "
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 3.85,
+  "d_ararasa": 4.35,
+  "rating": "4.5",
+  "lat": -6.3139394,
+  "lng": 106.6604612,
+  "info": "MR.DIY | 4.5 | Home improvement store \u00b7 Jl. Raya Serpong | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 0.02,
+  "d_ararasa": 2.85,
+  "rating": "4.4",
+  "lat": -6.2795843,
+  "lng": 106.662886,
+  "info": "MR.DIY | 4.4 | Home improvement store \u00b7 BSD Plaza Lantai 1, Jl. Pahlawan Seribu No.Sektor "
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 5.22,
+  "d_ararasa": 7.28,
+  "rating": "4.7",
+  "lat": -6.3135062,
+  "lng": 106.6951602,
+  "info": "MR.DIY | 4.7 | Home improvement store \u00b7 Jl. Ciater Raya, Kel Jl. Mekar Jaya No.48 | Open \u00b7"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 5.14,
+  "d_ararasa": 7.85,
+  "rating": "4.9",
+  "lat": -6.2584689,
+  "lng": 106.7041589,
+  "info": "MR.DIY | 4.9 | Home improvement store \u00b7 Jl. Jombang Raya No.59 | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 6.29,
+  "rating": "4.9",
+  "lat": -6.2402286,
+  "lng": 106.675328,
+  "info": "MR.DIY | 4.9 | Home improvement store \u00b7 Transmart Graha Bintaro, Jl. Boulevard Graha Raya "
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 7.7,
+  "d_ararasa": 4.86,
+  "rating": "4.3",
+  "lat": -6.2866636,
+  "lng": 106.5934874,
+  "info": "MR.DIY | 4.3 | Home improvement store \u00b7 Jl. Raya Legok - Karawaci No.KM 27 | Open \u00b7 Closes"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Gading Serpong",
+  "d_bsdplaza": 5.16,
+  "d_ararasa": 3.73,
+  "rating": "4.5",
+  "lat": -6.2506212,
+  "lng": 106.626154,
+  "info": "Mitra10 Gading Serpong | 4.5 | Building materials market \u00b7 Jl. Boulevard Raya Gading Serpo"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 QBig BSD City",
+  "d_bsdplaza": 3.0,
+  "d_ararasa": 0.45,
+  "rating": "4.6",
+  "lat": -6.2861953,
+  "lng": 106.6364532,
+  "info": "Mitra10 QBig BSD City | 4.6 | Home improvement store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama | Open \u00b7 Clo"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Gading Serpong",
+  "d_bsdplaza": 6.22,
+  "d_ararasa": 4.75,
+  "rating": "3.0",
+  "lat": -6.243324,
+  "lng": 106.6197254,
+  "info": "Mitra10 Gading Serpong | 3.0 | Fish restaurant \u00b7 Jl. Boulevard Raya Gading Serpong, Curug "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Bintaro Jaya",
+  "d_bsdplaza": 3.33,
+  "d_ararasa": 6.11,
+  "rating": "4.3",
+  "lat": -6.2680017,
+  "lng": 106.6906377,
+  "info": "Mitra10 Bintaro Jaya | 4.3 | Home improvement store \u00b7 \ue934 \u00b7 Jl. Boulevard Bintaro Jaya No.01"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 QBig BSD",
+  "d_bsdplaza": 2.85,
+  "d_ararasa": 0.07,
+  "rating": null,
+  "lat": -6.2828969,
+  "lng": 106.6371581,
+  "info": "Mitra10 QBig BSD | No reviews | Fish restaurant \u00b7 Jl. BSD Raya Utama, Lengkong Kulon, Kec."
+ },
+ {
+  "brand": "Pet_Kingdom",
+  "name": "Pet Kingdom",
+  "d_bsdplaza": 2.92,
+  "d_ararasa": 0.45,
+  "rating": "4.8",
+  "lat": -6.2863517,
+  "lng": 106.6372758,
+  "info": "Pet Kingdom | 4.8 | Pet supply store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama | Open \u00b7 Closes 10\u202fPM \u00b7 +62 "
+ },
+ {
+  "brand": "Selma",
+  "name": "SELMA FURNITURE - Living World Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.58,
+  "rating": "5.0",
+  "lat": -6.2443876,
+  "lng": 106.653631,
+  "info": "SELMA FURNITURE - Living World Alam Sutera | 5.0 | Millwork shop \u00b7 Living World Alam Suter"
+ },
+ {
+  "brand": "Toys_Kingdom",
+  "name": "Toys Kingdom QBig",
+  "d_bsdplaza": 2.86,
+  "d_ararasa": 0.37,
+  "rating": "4.9",
+  "lat": -6.2855622,
+  "lng": 106.6375896,
+  "info": "Toys Kingdom QBig | 4.9 | Toy store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama No.05 QBIG Lt. G-03 | Open \u00b7 "
+ },
+ {
+  "brand": "Toys_Kingdom",
+  "name": "Toys Kingdom Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.53,
+  "rating": "4.7",
+  "lat": -6.2446339,
+  "lng": 106.6529584,
+  "info": "Toys Kingdom Alam Sutera | 4.7 | Toy store \u00b7 \ue934 \u00b7 Living World Mall, Jl. Alam Sutera Boulev"
+ },
+ {
+  "brand": "IKEA",
+  "name": "IKEA Alam Sutera",
+  "lat": -6.2196546,
+  "lng": 106.6631162,
+  "d_bsdplaza": 6.6,
+  "d_ararasa": 7.6
+ }
+]

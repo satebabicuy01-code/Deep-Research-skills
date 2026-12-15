@@ -1,0 +1,122 @@
+[
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=BSD+Plaza+Jl.+Pahlawan+Seribu+Serpong",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **BSD Plaza**",
+  "final": "https://www.google.com/maps/place/BSD+Plaza/@-6.2794175,106.6627452,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb1982210b73:0xfa4e7a509dd69041!8m2!3d-6.2794175!4d106.6627452!16s%2Fg%2F1tdjtfs1?entry=ttu&g_ep=E"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Super+Indo+Bumi+Serpong+Damai+BSD+Plaza",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **Super Indo Bumi Serpong Damai**",
+  "final": "https://www.google.com/maps/place/Super+Indo+Bumi+Serpong+Damai/@-6.2793683,106.662855,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb173784ab5f:0x777f3e8cf0882bfd!8m2!3d-6.2793683!4d106.662855!16s%2Fg%2F1v90f61"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=BEZA+Food+Court+BSD+Plaza",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **BEZA Food Court**",
+  "final": "https://www.google.com/maps/place/BEZA+Food+Court/@-6.2790409,106.6629134,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb1735c15669:0x5b68186375919eb1!8m2!3d-6.2790409!4d106.6629134!16s%2Fg%2F11bzt8yjjv?entry=tt"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=BSD+Plaza+XXI",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **BSD Plaza XXI**",
+  "final": "https://www.google.com/maps/place/BSD+Plaza+XXI/@-6.2793505,106.6628966,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb1730adf02d:0xe444ce4257089eaa!8m2!3d-6.2793505!4d106.6628966!16s%2Fg%2F1hd_8zbh0?entry=ttu&g"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=MR.DIY+BSD+Plaza",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **MR.DIY**",
+  "final": "https://www.google.com/maps/place/MR.DIY/@-6.2795843,106.662886,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb848a275503:0x393ad888e8ac07f2!8m2!3d-6.2795843!4d106.662886!16s%2Fg%2F11xg3sp6tm?entry=ttu&g_ep=Egoy"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Ararasa+BSD",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **Ararasa BSD**",
+  "final": "https://www.google.com/maps/place/Ararasa+BSD/@-6.2822752,106.6372762,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb86ef285f2b:0x2372a05b061d99f8!8m2!3d-6.2822752!4d106.6372762!16s%2Fg%2F11j0j1rqgv?entry=ttu&g_"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Burger+King+Ararasa",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **Burger King Ararasa**",
+  "final": "https://www.google.com/maps/place/Burger+King+Ararasa/@-6.2818443,106.6371008,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb7dc3d3a795:0x881ecd60c0e91082!8m2!3d-6.2818443!4d106.6371008!16s%2Fg%2F11j2079_tb?entr"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=AMPM+Dance+Studio+Ararasa+BSD",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **AMPM Dance Studio**",
+  "final": "https://www.google.com/maps/place/AMPM+Dance+Studio/@-6.2825212,106.6376413,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fbb06d2f82fb:0x7616e9ebaa27c235!8m2!3d-6.2825212!4d106.6376413!16s%2Fg%2F11tk9jtxgx?entry="
+ },
+ {
+  "url": "https://x.com/ararasa_bsd",
+  "verdict": "⚠️ Tidak bisa dicek otomatis",
+  "note": "X/Twitter memblokir browser otomatis (HTTP 403); kemungkinan perlu login",
+  "final": "https://x.com/ararasa_bsd"
+ },
+ {
+  "url": "https://id.wikipedia.org/wiki/BSD_Plaza",
+  "verdict": "✅ OK",
+  "note": "Terbuka: BSD Plaza - Wikipedia bahasa Indonesia, ensiklopedia bebas",
+  "final": "https://id.wikipedia.org/wiki/BSD_Plaza"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=AEON+Mall+BSD+City",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **AEON Mall BSD City**",
+  "final": "https://www.google.com/maps/place/AEON+Mall+BSD+City/@-6.3048614,106.6432633,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fbcbd372dbcf:0xf96b8f0f880ed863!8m2!3d-6.3048614!4d106.6432633!16s%2Fg%2F11h_5xtgn6?entry"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=The+Breeze+BSD+City",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **The Breeze BSD City**",
+  "final": "https://www.google.com/maps/place/The+Breeze+BSD+City/@-6.3018351,106.6537419,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb03fd576c99:0xf5e7f5736ced52fa!8m2!3d-6.3018351!4d106.6537419!16s%2Fg%2F11fjtgndvf?entr"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=QBIG+BSD+City",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **QBIG BSD City**",
+  "final": "https://www.google.com/maps/place/QBIG+BSD+City/@-6.2843828,106.6368687,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb4030859dfb:0xbc8402640a0b831d!8m2!3d-6.2843828!4d106.6368687!16s%2Fg%2F11bwhb86pv?entry=ttu&"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Summarecon+Mall+Serpong",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **Summarecon Mall Serpong**",
+  "final": "https://www.google.com/maps/place/Summarecon+Mall+Serpong/@-6.2410867,106.6283384,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fc0a0f186afd:0x355ee4742c69b52c!8m2!3d-6.2410867!4d106.6283384!16s%2Fg%2F1236g_70?en"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=ITC+BSD+City",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **ITC BSD City**",
+  "final": "https://www.google.com/maps/place/ITC+BSD+City/@-6.2862531,106.6642867,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb24bf110511:0x7e01add1f1c13d19!8m2!3d-6.2862531!4d106.6642867!16s%2Fg%2F1tfr7m52?entry=ttu&g_e"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=TerasKota+BSD",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **TerasKota**",
+  "final": "https://www.google.com/maps/place/TerasKota/@-6.2955633,106.6674867,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb249126ae2b:0x77f0f9f1b6b6cc39!8m2!3d-6.2955633!4d106.6674867!16s%2Fg%2F1hc0h3465?entry=ttu&g_ep="
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=BSD+Junction",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **BSD Junction**",
+  "final": "https://www.google.com/maps/place/BSD+Junction/@-6.2856478,106.6645141,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fdd000000017:0x8f5214a2203781cd!8m2!3d-6.2856478!4d106.6645141!16s%2Fg%2F1hc0hrjft?entry=ttu&g_"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Living+World+Alam+Sutera",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **Living World Alam Sutera**",
+  "final": "https://www.google.com/maps/place/Living+World+Alam+Sutera/@-6.2443767,106.653103,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fbbfddc33093:0x12783cb2371fb070!8m2!3d-6.2443767!4d106.653103!16s%2Fg%2F1yxkhqrjs?en"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=AZKO+QBig+BSD",
+  "verdict": "✅ OK",
+  "note": "Google Maps membuka tempat: **AZKO QBig BSD**",
+  "final": "https://www.google.com/maps/place/AZKO+QBig+BSD/@-6.2859171,106.6382801,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69fb5d78064b53:0x28ebdcdfaba15b7e!8m2!3d-6.2859171!4d106.6382801!16s%2Fg%2F11cnc9q9wb?entry=ttu&"
+ },
+ {
+  "url": "https://www.google.com/maps/search/AZKO/@-6.2850,106.6550,13z",
+  "verdict": "✅ OK (daftar)",
+  "note": "Google Maps menampilkan daftar hasil: AZKO Bintaro Jombang | AZKO Graha Raya Silktown | AZKO QBig BSD",
+  "final": "https://www.google.com/maps/search/AZKO/@-6.285,106.655,13z?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+ }
+]

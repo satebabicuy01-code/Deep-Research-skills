@@ -1,0 +1,410 @@
+[
+ {
+  "q": "Stasiun Rawa Buntu",
+  "name": "Rawa Buntu",
+  "lat": -6.3149825,
+  "lng": 106.6762688,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Stasiun Serpong",
+  "name": "See photos",
+  "lat": -6.3201685,
+  "lng": 106.6655541,
+  "rating": "Serpong",
+  "cat": "4.0"
+ },
+ {
+  "q": "Stasiun Cisauk",
+  "name": "See photos",
+  "lat": -6.32445,
+  "lng": 106.64165,
+  "rating": "Stasiun Cisauk",
+  "cat": "4.6"
+ },
+ {
+  "q": "Stasiun Jurangmangu",
+  "name": "Jurang Mangu",
+  "lat": -6.2887899,
+  "lng": 106.7291221,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Gerbang Tol BSD",
+  "name": "West BSD 1 Toll Gate",
+  "lat": -6.3096537,
+  "lng": 106.6413122,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Intermoda BSD City",
+  "name": "Intermoda BSD City",
+  "lat": -6.318103,
+  "lng": 106.647026,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Eka Hospital BSD",
+  "name": "See photos",
+  "lat": -6.2989741,
+  "lng": 106.669916,
+  "rating": "Eka Hospital",
+  "cat": "4.6"
+ },
+ {
+  "q": "RS Medika BSD",
+  "name": "RS Columbia Asia BSD",
+  "lat": -6.2842685,
+  "lng": 106.6677385,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "RS Hermina Serpong",
+  "name": "See photos",
+  "lat": -6.3465637,
+  "lng": 106.6857013,
+  "rating": "Hermina Hospital Serpong",
+  "cat": "RSU Hermina Serpong"
+ },
+ {
+  "q": "Omni Hospital Alam Sutera",
+  "name": "RS EMC Alam Sutera",
+  "lat": -6.2450065,
+  "lng": 106.651195,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Mayapada Hospital Tangerang",
+  "name": "Mayapada Hospital Tangerang (MHTG)",
+  "lat": -6.2050294,
+  "lng": 106.6415185,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "RS Mitra Keluarga Gading Serpong",
+  "name": "See photos",
+  "lat": -6.2496202,
+  "lng": 106.6099875,
+  "rating": "Mitra Keluarga Hospital Gading Serpong",
+  "cat": "Mitra Keluarga Gading Serpong"
+ },
+ {
+  "q": "RS St Carolus Summarecon Serpong",
+  "name": "See photos",
+  "lat": -6.246994,
+  "lng": 106.642367,
+  "rating": "St. Carolus Hospital Serpong Summarecon",
+  "cat": "Rumah Sakit St. Carolus Summarecon Serpong"
+ },
+ {
+  "q": "Bethsaida Hospital Gading Serpong",
+  "name": "See photos",
+  "lat": -6.2547372,
+  "lng": 106.6224339,
+  "rating": "Bethsaida Hospital Gading Serpong",
+  "cat": "RS Bethsaida"
+ },
+ {
+  "q": "Universitas Prasetiya Mulya BSD",
+  "name": "See photos",
+  "lat": -6.300393,
+  "lng": 106.639976,
+  "rating": "Universitas Prasetiya Mulya - BSD Campus",
+  "cat": "4.6"
+ },
+ {
+  "q": "Swiss German University BSD",
+  "name": "See photos",
+  "lat": -6.2255023,
+  "lng": 106.6548988,
+  "rating": "Swiss German University The Prominence Tower Campus",
+  "cat": "4.7"
+ },
+ {
+  "q": "Monash University Indonesia BSD",
+  "name": "See photos",
+  "lat": -6.3024818,
+  "lng": 106.6521354,
+  "rating": "Monash University, Indonesia",
+  "cat": "4.8"
+ },
+ {
+  "q": "Institut Teknologi Indonesia Serpong",
+  "name": "See photos",
+  "lat": -6.3437692,
+  "lng": 106.6757172,
+  "rating": "Institute of Technology Indonesia",
+  "cat": "Institut Teknologi Indonesia (ITI)"
+ },
+ {
+  "q": "Universitas Atma Jaya BSD",
+  "name": "See photos",
+  "lat": -6.317472,
+  "lng": 106.65036,
+  "rating": "Unika Atma Jaya Kampus 3 BSD",
+  "cat": "4.7"
+ },
+ {
+  "q": "Universitas Multimedia Nusantara",
+  "name": "See photos",
+  "lat": -6.256738,
+  "lng": 106.6183029,
+  "rating": "Multimedia Nusantara University",
+  "cat": "Universitas Multimedia Nusantara"
+ },
+ {
+  "q": "Universitas Pradita",
+  "name": "See photos",
+  "lat": -6.260792,
+  "lng": 106.6184413,
+  "rating": "Pradita University",
+  "cat": "Universitas Pradita"
+ },
+ {
+  "q": "Sinarmas World Academy",
+  "name": "Sinarmas World Academy",
+  "lat": -6.3011665,
+  "lng": 106.662244,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Sekolah Global Jaya",
+  "name": "Global Jaya School",
+  "lat": -6.2810057,
+  "lng": 106.6996906,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "BPK Penabur BSD",
+  "name": "Penabur Christian Senior High School Gading Serpong",
+  "lat": -6.2353401,
+  "lng": 106.6267903,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Santa Ursula BSD",
+  "name": "See photos",
+  "lat": -6.3011392,
+  "lng": 106.6829884,
+  "rating": "Sekolah Dasar Santa Ursula BSD Catholic School",
+  "cat": "Santa Ursula BSD Catholic School"
+ },
+ {
+  "q": "Al Azhar BSD",
+  "name": "SD Islam Al-Azhar Bumi Serpong Damai",
+  "lat": -6.2883176,
+  "lng": 106.6737984,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Sekolah Pelita Harapan",
+  "name": "Sekolah Pelita Harapan Lippo Village",
+  "lat": -6.2408744,
+  "lng": 106.6057022,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Tunas Muda School BSD",
+  "name": "Tunas Muda School Meruya",
+  "lat": -6.1922292,
+  "lng": 106.7272364,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Green Office Park BSD",
+  "name": "",
+  "lat": -6.3002169,
+  "lng": 106.6519435,
+  "rating": "Directions",
+  "cat": ""
+ },
+ {
+  "q": "Wisma BCA BSD",
+  "name": "See photos",
+  "lat": -6.2952583,
+  "lng": 106.6658598,
+  "rating": "Wisma BCA BSD",
+  "cat": "4.5"
+ },
+ {
+  "q": "Sinar Mas Land Plaza BSD",
+  "name": "See photos",
+  "lat": -6.3015567,
+  "lng": 106.6513501,
+  "rating": "Sinar Mas Land Plaza BSD City",
+  "cat": "4.5"
+ },
+ {
+  "q": "ICE BSD",
+  "name": "Indonesia Convention Exhibition (ICE) BSD City",
+  "lat": -6.3004202,
+  "lng": 106.6364517,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Unilever Indonesia Head Office BSD",
+  "name": "Grha Unilever",
+  "lat": -6.3005512,
+  "lng": 106.650696,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Digital Hub BSD",
+  "name": "See photos",
+  "lat": -6.3068408,
+  "lng": 106.6540235,
+  "rating": "Digital Hub BSD City",
+  "cat": "4.7"
+ },
+ {
+  "q": "Griya Loka BSD",
+  "name": "BSD Griya Loka Sektor 1 7",
+  "lat": -6.2972825,
+  "lng": 106.6790009,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Taman Giri Loka BSD",
+  "name": "See photos",
+  "lat": -6.2884329,
+  "lng": 106.6787957,
+  "rating": "Taman Giri Loka",
+  "cat": "4.5"
+ },
+ {
+  "q": "Anggrek Loka BSD",
+  "name": "Anggrek Loka Sektor 2.2",
+  "lat": -6.30383,
+  "lng": 106.669365,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Nusaloka BSD",
+  "name": "Nusaloka",
+  "lat": -6.29767,
+  "lng": 106.6930894,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Puspita Loka BSD",
+  "name": "Puspita Loka - BSD",
+  "lat": -6.2897264,
+  "lng": 106.6730646,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Kencana Loka BSD",
+  "name": "Kencana Loka Sektor 12.5",
+  "lat": -6.3239137,
+  "lng": 106.6910358,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Villa Melati Mas",
+  "name": "Villa Melati Mas",
+  "lat": -6.2700247,
+  "lng": 106.6562742,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "De Park BSD City",
+  "name": "홈홈Perumahan DePark Cluster DeCajuputi BSD CITY",
+  "lat": -6.2869239,
+  "lng": 106.6448336,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Foresta BSD",
+  "name": "FORESTA BSD CITY",
+  "lat": -6.299435,
+  "lng": 106.6475202,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "The Green BSD",
+  "name": "See photos",
+  "lat": -6.3163015,
+  "lng": 106.6716273,
+  "rating": "The Green BSD",
+  "cat": "4.7"
+ },
+ {
+  "q": "Navapark BSD",
+  "name": "Lancewood, Navapark BSD City",
+  "lat": -6.2968496,
+  "lng": 106.6499741,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Vanya Park BSD",
+  "name": "See photos",
+  "lat": -6.2959012,
+  "lng": 106.6213069,
+  "rating": "VANYA PARK - BSD CITY",
+  "cat": "4.6"
+ },
+ {
+  "q": "Pasar Modern BSD",
+  "name": "Pasar Modern BSD City",
+  "lat": -6.3045281,
+  "lng": 106.6848223,
+  "rating": null,
+  "cat": null
+ },
+ {
+  "q": "Pasar Intermoda BSD",
+  "name": "See photos",
+  "lat": -6.3202384,
+  "lng": 106.6434565,
+  "rating": "Pasar Modern Intermoda BSD City",
+  "cat": "4.6"
+ },
+ {
+  "q": "IKEA Alam Sutera",
+  "name": "See photos",
+  "lat": -6.2196546,
+  "lng": 106.6631162,
+  "rating": "IKEA Alam Sutera",
+  "cat": "4.7"
+ },
+ {
+  "q": "Living Plaza Bintaro",
+  "name": "Building",
+  "lat": -6.2784598,
+  "lng": 106.7201629,
+  "rating": "",
+  "cat": "Directions"
+ },
+ {
+  "q": "Super Indo BSD City",
+  "name": "Super Indo BSD City",
+  "lat": -6.2807198,
+  "lng": 106.6368499,
+  "rating": null,
+  "cat": null
+ }
+]

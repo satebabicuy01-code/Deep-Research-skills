@@ -1,0 +1,1162 @@
+[
+ {
+  "brand": "AZKO",
+  "name": "AZKO QBig BSD",
+  "d_bsdplaza": 2.8,
+  "d_ararasa": 0.42,
+  "rating": "4.7",
+  "lat": -6.2859171,
+  "lng": 106.6382801,
+  "info": "AZKO QBig BSD | 4.7 | Home improvement store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama No.03-05 Blk H/G | S"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Graha Raya Silktown",
+  "d_bsdplaza": 4.31,
+  "d_ararasa": 5.64,
+  "rating": "4.9",
+  "lat": -6.2408921,
+  "lng": 106.6667704,
+  "info": "AZKO Graha Raya Silktown | 4.9 | Home improvement store \u00b7 Jl. Boulevard Graha Raya No.1 | "
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Bintaro Jombang",
+  "d_bsdplaza": 4.5,
+  "d_ararasa": 7.25,
+  "rating": "4.9",
+  "lat": -6.2871962,
+  "lng": 106.7027127,
+  "info": "AZKO Bintaro Jombang | 4.9 | Home improvement store \u00b7 Ruko bintaro baru, Jl. Jombang Raya "
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Rawa Buntu",
+  "d_bsdplaza": 5.28,
+  "d_ararasa": 6.75,
+  "rating": "4.9",
+  "lat": -6.3222326,
+  "lng": 106.6833015,
+  "info": "AZKO Rawa Buntu | 4.9 | Home improvement store \u00b7 Jl. Raya Rawa Buntu No.70 | Open \u00b7 Closes"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Living World Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.59,
+  "rating": "4.7",
+  "lat": -6.2443935,
+  "lng": 106.6538471,
+  "info": "AZKO Living World Alam Sutera | 4.7 | Home improvement store \u00b7 \ue934 \u00b7 Alam Sutera Boulevard K"
+ },
+ {
+  "brand": "AZKO",
+  "name": "AZKO Paramount Serpong",
+  "d_bsdplaza": 5.78,
+  "d_ararasa": 4.98,
+  "rating": "4.6",
+  "lat": -6.2378685,
+  "lng": 106.6313396,
+  "info": "AZKO Paramount Serpong | 4.6 | Home improvement store \u00b7 \ue934 \u00b7 Paramount Serpong, Raya & No.2"
+ },
+ {
+  "brand": "AZKO",
+  "name": "Chatime Azko Rawa Buntu",
+  "d_bsdplaza": 5.29,
+  "d_ararasa": 6.77,
+  "rating": "4.6",
+  "lat": -6.3224115,
+  "lng": 106.6832904,
+  "info": "Chatime Azko Rawa Buntu | 4.6 | Bubble tea store \u00b7 Jl. Raya Viktor Bsd No.70 | Open \u00b7 Clos"
+ },
+ {
+  "brand": "Ace_Hardware",
+  "name": "ACE Hardware \u00c6ON MALL BSD City",
+  "d_bsdplaza": 3.61,
+  "d_ararasa": 2.57,
+  "rating": "4.8",
+  "lat": -6.3048003,
+  "lng": 106.6423868,
+  "info": "ACE Hardware \u00c6ON MALL BSD City | 4.8 | Hardware store \u00b7 MJVV+J5F \u00c6ON Mall BSD City | Open "
+ },
+ {
+  "brand": "Ataru",
+  "name": "ATARU QBIG BSD City",
+  "d_bsdplaza": 2.93,
+  "d_ararasa": 0.42,
+  "rating": "4.6",
+  "lat": -6.2860556,
+  "lng": 106.637133,
+  "info": "ATARU QBIG BSD City | 4.6 | Shopping mall \u00b7 PJ7P+HVC | Open \u00b7 Closes 10\u202fPM \u00b7 +62 858-1402-"
+ },
+ {
+  "brand": "Ataru",
+  "name": "Ataru Living World Alam Sutera",
+  "d_bsdplaza": 4.09,
+  "d_ararasa": 4.62,
+  "rating": "4.9",
+  "lat": -6.243845,
+  "lng": 106.653218,
+  "info": "Ataru Living World Alam Sutera | 4.9 | Home goods store \u00b7 ALAM SUTERA, Jl. Alam Sutera Bou"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime BSD The Breeze",
+  "d_bsdplaza": 2.66,
+  "d_ararasa": 2.88,
+  "rating": "4.7",
+  "lat": -6.3018571,
+  "lng": 106.6543109,
+  "info": "Chatime BSD The Breeze | 4.7 | Bubble tea store \u00b7 The Breeze, Bsd City, Jl. BSD Green Offi"
+ },
+ {
+  "brand": "Chatime",
+  "name": "CHATIME",
+  "d_bsdplaza": 2.8,
+  "d_ararasa": 0.49,
+  "rating": "4.6",
+  "lat": -6.2865233,
+  "lng": 106.6384714,
+  "info": "CHATIME | 4.6 | Bubble tea store \u00b7 Jl. BSD Raya Utama | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime Teras kota BSD",
+  "d_bsdplaza": 1.9,
+  "d_ararasa": 3.65,
+  "rating": "4.4",
+  "lat": -6.295882,
+  "lng": 106.6673578,
+  "info": "Chatime Teras kota BSD | 4.4 | Bubble tea store | Open \u00b7 Closes 9:30\u202fPM \u00b7 +62 851-7983-485"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime & Cupbop - Foodcourt Living World Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.58,
+  "rating": "4.8",
+  "lat": -6.2443876,
+  "lng": 106.653631,
+  "info": "Chatime & Cupbop - Foodcourt Living World Alam Sutera | 4.8 | Bubble tea store \u00b7 Living Wo"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime - BP Paramount Serpong",
+  "d_bsdplaza": 3.96,
+  "d_ararasa": 2.07,
+  "rating": "4.4",
+  "lat": -6.2651752,
+  "lng": 106.6298651,
+  "info": "Chatime - BP Paramount Serpong | 4.4 | Bubble tea store \u00b7 Jl. Ir.Sukarno No.Lot 1 | Open \u00b7"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime Summarecon Mall Serpong",
+  "d_bsdplaza": 5.79,
+  "d_ararasa": 4.79,
+  "rating": "4.8",
+  "lat": -6.2400731,
+  "lng": 106.6284668,
+  "info": "Chatime Summarecon Mall Serpong | 4.8 | Bubble tea store \u00b7 Sentra Gading Serpong, Jl. Gadi"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime Kios BP Ciater",
+  "d_bsdplaza": 5.4,
+  "d_ararasa": 7.48,
+  "rating": "4.9",
+  "lat": -6.3142871,
+  "lng": 106.6967673,
+  "info": "Chatime Kios BP Ciater | 4.9 | Bubble tea store \u00b7 Jalan Ciater Raya.15310, Blok Rh No.17 |"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime AEON BSD",
+  "d_bsdplaza": 3.56,
+  "d_ararasa": 2.61,
+  "rating": "4.5",
+  "lat": -6.3049906,
+  "lng": 106.6433239,
+  "info": "Chatime AEON BSD | 4.5 | Bubble tea store \u00b7 \uf54a \u00b7 AEON Mall, Jl. BSD Raya Utama No.63 Ground"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime",
+  "d_bsdplaza": 4.55,
+  "d_ararasa": 6.27,
+  "rating": "4.8",
+  "lat": -6.2405338,
+  "lng": 106.6754393,
+  "info": "Chatime | 4.8 | Bubble tea store | Open \u00b7 Closes 10\u202fPM \u00b7 +62 21 5829099"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime - Paramount Serpong",
+  "d_bsdplaza": 5.77,
+  "d_ararasa": 4.97,
+  "rating": "4.4",
+  "lat": -6.2379566,
+  "lng": 106.6313811,
+  "info": "Chatime - Paramount Serpong | 4.4 | Bubble tea store \u00b7 Paramount Serpong, Jl. Gading Serpo"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime Kios - Graha Raya Silk Town",
+  "d_bsdplaza": 4.29,
+  "d_ararasa": 5.63,
+  "rating": "4.7",
+  "lat": -6.2410158,
+  "lng": 106.6667741,
+  "info": "Chatime Kios - Graha Raya Silk Town | 4.7 | Beverage distributor \u00b7 Jl. Boulevard Graha Ray"
+ },
+ {
+  "brand": "Chatime",
+  "name": "Chatime Atealier - LW Alam Sutera Serpong",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.53,
+  "rating": "4.7",
+  "lat": -6.2446039,
+  "lng": 106.6529479,
+  "info": "Chatime Atealier - LW Alam Sutera Serpong | 4.7 | Bubble tea store \u00b7 LIVING WORLD UNIT G-l"
+ },
+ {
+  "brand": "Courts",
+  "name": "COURTS Retail Indonesia (Head Office)",
+  "d_bsdplaza": 2.75,
+  "d_ararasa": 0.74,
+  "rating": "4.7",
+  "lat": -6.2884719,
+  "lng": 106.6396024,
+  "info": "COURTS Retail Indonesia (Head Office) | 4.7 | Corporate office \u00b7 Foresta Business Loft Sig"
+ },
+ {
+  "brand": "Courts",
+  "name": "COURTS Pusat Elektronik dan Furnitur Gading Serpong",
+  "d_bsdplaza": 5.39,
+  "d_ararasa": 4.22,
+  "rating": "5.0",
+  "lat": -6.2454158,
+  "lng": 106.6280501,
+  "info": "COURTS Pusat Elektronik dan Furnitur Gading Serpong | 5.0 | Electronics store \u00b7 \ue934 \u00b7 Ruko G"
+ },
+ {
+  "brand": "Courts",
+  "name": "Courts Mega Store",
+  "d_bsdplaza": 2.75,
+  "d_ararasa": 0.49,
+  "rating": "1.0",
+  "lat": -6.28639,
+  "lng": 106.63886,
+  "info": "Courts Mega Store | 1.0 | Bus stop | \ue52e"
+ },
+ {
+  "brand": "Courts",
+  "name": "Dugout Club Arena | Mini Soccer Field and Padel Courts",
+  "d_bsdplaza": 3.49,
+  "d_ararasa": 1.14,
+  "rating": "4.9",
+  "lat": -6.2918844,
+  "lng": 106.6337411,
+  "info": "Dugout Club Arena | Mini Soccer Field and Padel Courts | 4.9 | Sports club \u00b7 Jl. Raya Page"
+ },
+ {
+  "brand": "Courts",
+  "name": "Summa Courts & Wellness Club",
+  "d_bsdplaza": 5.45,
+  "d_ararasa": 4.39,
+  "rating": "5.0",
+  "lat": -6.3217676,
+  "lng": 106.6378728,
+  "info": "Summa Courts & Wellness Club | 5.0 | Padel club \u00b7 Jl. Raya Cisauk No.70 | \ue52e"
+ },
+ {
+  "brand": "Courts",
+  "name": "COURTS Megastore BSD",
+  "d_bsdplaza": 2.77,
+  "d_ararasa": 0.5,
+  "rating": "4.2",
+  "lat": -6.286508,
+  "lng": 106.638703,
+  "info": "COURTS Megastore BSD | 4.2 | Electronics store \u00b7 \ue934 \u00b7 Jl BSD Raya Utama, Blok G-03, Lengkon"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Tangerang Selatan",
+  "d_bsdplaza": 4.55,
+  "d_ararasa": 4.84,
+  "rating": "4.5",
+  "lat": -6.2405921,
+  "lng": 106.6497611,
+  "info": "Depo Bangunan Tangerang Selatan | 4.5 | Hardware store \u00b7 \ue934 \u00b7 Jl. Raya Serpong No.KM.2 | Op"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "JOTUN STUDIO DEPO BANGUNAN ALAM SUTERA",
+  "d_bsdplaza": 4.58,
+  "d_ararasa": 4.81,
+  "rating": "4.8",
+  "lat": -6.2406067,
+  "lng": 106.6489334,
+  "info": "JOTUN STUDIO DEPO BANGUNAN ALAM SUTERA | 4.8 | Building materials store \u00b7 Jl. Raya Serpong"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Karcher Depo Bangunan Alam Sutera",
+  "d_bsdplaza": 4.58,
+  "d_ararasa": 4.83,
+  "rating": "4.6",
+  "lat": -6.240493,
+  "lng": 106.6491509,
+  "info": "Karcher Depo Bangunan Alam Sutera | 4.6 | Electronics store \u00b7 \ue934 \u00b7 Jl. Raya Serpong Kilomet"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "SIKA STORE DEPO BANGUNAN SERPONG",
+  "d_bsdplaza": 4.53,
+  "d_ararasa": 4.82,
+  "rating": "5.0",
+  "lat": -6.2407494,
+  "lng": 106.6498239,
+  "info": "SIKA STORE DEPO BANGUNAN SERPONG | 5.0 | Hardware store \u00b7 Jl. Raya Serpong No.KM.2 | Open "
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Alam Sutera Tangerang",
+  "d_bsdplaza": 4.5,
+  "d_ararasa": 4.79,
+  "rating": null,
+  "lat": -6.241051,
+  "lng": 106.6499235,
+  "info": "Depo Bangunan Alam Sutera Tangerang | No reviews | Pakulonan | Kec. Serpong Utara"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Alam Sutera Tangerang",
+  "d_bsdplaza": 4.55,
+  "d_ararasa": 4.86,
+  "rating": null,
+  "lat": -6.2404634,
+  "lng": 106.6501768,
+  "info": "Depo Bangunan Alam Sutera Tangerang | No reviews | Pakulonan | Kec. Serpong Utara"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Alam Sutera Tangerang",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 4.85,
+  "rating": null,
+  "lat": -6.2404657,
+  "lng": 106.6497969,
+  "info": "Depo Bangunan Alam Sutera Tangerang | No reviews | Pakulonan | Kec. Serpong Utara"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Depo Bangunan Alam Sutera Tangerang",
+  "d_bsdplaza": 4.58,
+  "d_ararasa": 4.88,
+  "rating": null,
+  "lat": -6.2402296,
+  "lng": 106.6499926,
+  "info": "Depo Bangunan Alam Sutera Tangerang | No reviews | Pakulonan | Kec. Serpong Utara"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Conwood Di Depo BANGUNAN Alam Sutera Serpong",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 4.84,
+  "rating": "5.0",
+  "lat": -6.2404837,
+  "lng": 106.6493963,
+  "info": "Conwood Di Depo BANGUNAN Alam Sutera Serpong | 5.0 | Corporate office \u00b7 Jl. Raya Serpong N"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "IDEMU Depo Bangunan Alam Sutera",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 4.83,
+  "rating": "5.0",
+  "lat": -6.2405357,
+  "lng": 106.6493711,
+  "info": "IDEMU Depo Bangunan Alam Sutera | 5.0 | Furniture store \u00b7 Jl. Raya Serpong No.KM.2 | Open "
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "Toko Cat Tembok Sanlex Depo Bangunan Serpong",
+  "d_bsdplaza": 4.54,
+  "d_ararasa": 4.79,
+  "rating": "5.0",
+  "lat": -6.2408887,
+  "lng": 106.6491563,
+  "info": "Toko Cat Tembok Sanlex Depo Bangunan Serpong | 5.0 | Building materials store \u00b7 Jl. Raya S"
+ },
+ {
+  "brand": "Depo_Bangunan",
+  "name": "ATM Bank BCA 15-Depo Bangunan",
+  "d_bsdplaza": 4.24,
+  "d_ararasa": 4.49,
+  "rating": null,
+  "lat": -6.2437219,
+  "lng": 106.6493045,
+  "info": "ATM Bank BCA 15-Depo Bangunan | No reviews | Bank \u00b7 Jl. Raya Serpong No.Km | Open 24 hours"
+ },
+ {
+  "brand": "Eye_Soul",
+  "name": "Optik EYE SOUL QBIG",
+  "d_bsdplaza": 2.8,
+  "d_ararasa": 0.47,
+  "rating": "4.9",
+  "lat": -6.2863668,
+  "lng": 106.6384192,
+  "info": "Optik EYE SOUL QBIG | 4.9 | Optician \u00b7 Jl. BSD Boulevard Utara No.33 | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Hypermart - Gading Serpong",
+  "d_bsdplaza": 5.4,
+  "d_ararasa": 4.34,
+  "rating": "4.3",
+  "lat": -6.2440264,
+  "lng": 106.6293433,
+  "info": "Hypermart - Gading Serpong | 4.3 | Hypermarket \u00b7 \ue934 \u00b7 Jalan Boulevard Gading Golf M5/9 Kela"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "COWAY Hypermart Gading Serpong",
+  "d_bsdplaza": 5.4,
+  "d_ararasa": 4.34,
+  "rating": "5.0",
+  "lat": -6.2440448,
+  "lng": 106.6293333,
+  "info": "COWAY Hypermart Gading Serpong | 5.0 | Hypermarket \u00b7 Jalan Boulevard Gading Golf M5/9 Kela"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Hypermart Kelapa Adi Ompong",
+  "d_bsdplaza": 5.4,
+  "d_ararasa": 4.34,
+  "rating": null,
+  "lat": -6.2440294,
+  "lng": 106.6293451,
+  "info": "Hypermart Kelapa Adi Ompong | No reviews | Hypermarket \u00b7 Jalan Boulevard Gading Golf M5/9 "
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Hypermart - Gading Serpong",
+  "d_bsdplaza": 5.41,
+  "d_ararasa": 4.35,
+  "rating": null,
+  "lat": -6.2440094,
+  "lng": 106.6291649,
+  "info": "Hypermart - Gading Serpong | No reviews | Jl. Boulevard Raya Gading Serpong | Pakulonan Ba"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Lucky Cheese - Hypermart Villa Melati Mas",
+  "d_bsdplaza": 1.26,
+  "d_ararasa": 2.44,
+  "rating": null,
+  "lat": -6.270446,
+  "lng": 106.655844,
+  "info": "Lucky Cheese - Hypermart Villa Melati Mas | No reviews | Bakery \u00b7 Giant, Jl. Villa Melati "
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Barasap Hypermart Gading Serpong",
+  "d_bsdplaza": 5.36,
+  "d_ararasa": 4.32,
+  "rating": null,
+  "lat": -6.2442025,
+  "lng": 106.629683,
+  "info": "Barasap Hypermart Gading Serpong | No reviews | Restaurant \u00b7 Jl. Gading Golf Boulevard No."
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Onoroso Hypermart Gading Serpong",
+  "d_bsdplaza": 5.36,
+  "d_ararasa": 4.32,
+  "rating": null,
+  "lat": -6.2442025,
+  "lng": 106.629683,
+  "info": "Onoroso Hypermart Gading Serpong | No reviews | Coffee shop \u00b7 Jl. Gading Golf Boulevard No"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Waffelicious Hypermart Gading Serpong",
+  "d_bsdplaza": 5.41,
+  "d_ararasa": 4.35,
+  "rating": "2.5",
+  "lat": -6.2440042,
+  "lng": 106.6291706,
+  "info": "Waffelicious Hypermart Gading Serpong | 2.5 | Bakery \u00b7 Hypermart - Gading Serpong, Jl. Bou"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Tim's Donuts - Hypermart Gading Serpong",
+  "d_bsdplaza": 5.38,
+  "d_ararasa": 4.33,
+  "rating": "3.5",
+  "lat": -6.2440714,
+  "lng": 106.6294819,
+  "info": "Tim's Donuts - Hypermart Gading Serpong | 3.5 | Food producer \u00b7 Hypermart Gading Serpong, "
+ },
+ {
+  "brand": "Hypermart",
+  "name": "ATM CIMB NIAGA (Hypermart Gading Serpong)",
+  "d_bsdplaza": 5.37,
+  "d_ararasa": 4.34,
+  "rating": "5.0",
+  "lat": -6.2439716,
+  "lng": 106.6297754,
+  "info": "ATM CIMB NIAGA (Hypermart Gading Serpong) | 5.0(2) | ATM \u00b7 M5, Jl. Gading Golf Boulevard J"
+ },
+ {
+  "brand": "Hypermart",
+  "name": "Hypermart - Villa Melati Mas",
+  "d_bsdplaza": 1.35,
+  "d_ararasa": 2.45,
+  "rating": "4.3",
+  "lat": -6.2696386,
+  "lng": 106.6554552,
+  "info": "Hypermart - Villa Melati Mas | 4.3 | Hypermarket \u00b7 \ue934 \u00b7 Jl. Villa Melati Mas Raya Blok Q No"
+ },
+ {
+  "brand": "IKEA",
+  "name": "IKEA Pick up point BSD",
+  "d_bsdplaza": 3.53,
+  "d_ararasa": 5.71,
+  "rating": "4.8",
+  "lat": -6.3023573,
+  "lng": 106.6848334,
+  "info": "IKEA Pick up point BSD | 4.8 | Furniture store \u00b7 Ruko Barcelona, Jl. Letnan Sutopo | Open "
+ },
+ {
+  "brand": "Informa",
+  "name": "INFORMA QBIG BSD",
+  "d_bsdplaza": 2.76,
+  "d_ararasa": 0.31,
+  "rating": "4.7",
+  "lat": -6.284839,
+  "lng": 106.6383977,
+  "info": "INFORMA QBIG BSD | 4.7 | Furniture store \u00b7 \ue934 \u00b7 QBIG BSD Jl. Lengkong kulon, pagedangan, Jl"
+ },
+ {
+  "brand": "Informa",
+  "name": "Informa Electronics Qbig Mall BSD",
+  "d_bsdplaza": 2.81,
+  "d_ararasa": 0.3,
+  "rating": "5.0",
+  "lat": -6.2848716,
+  "lng": 106.6379348,
+  "info": "Informa Electronics Qbig Mall BSD | 5.0 | Electronics store \u00b7 Jl. BSD Raya Utama | Open \u00b7 "
+ },
+ {
+  "brand": "Informa",
+  "name": "INFORMA - LIVING WORLD ALAM SUTERA",
+  "d_bsdplaza": 4.05,
+  "d_ararasa": 4.6,
+  "rating": "4.7",
+  "lat": -6.2441963,
+  "lng": 106.6534603,
+  "info": "INFORMA - LIVING WORLD ALAM SUTERA | 4.7 | Furniture store \u00b7 \ue934 \u00b7 Living World Alam Sutera "
+ },
+ {
+  "brand": "Informa",
+  "name": "INFORMA CUSTOM FURNITURE QBIG",
+  "d_bsdplaza": 2.87,
+  "d_ararasa": 0.34,
+  "rating": "5.0",
+  "lat": -6.2853552,
+  "lng": 106.6374346,
+  "info": "INFORMA CUSTOM FURNITURE QBIG | 5.0 | Furniture manufacturer \u00b7 Jl. Lengkong Kulon | Open \u00b7"
+ },
+ {
+  "brand": "Informa",
+  "name": "Informa Electronics Living World Alam Sutera",
+  "d_bsdplaza": 4.04,
+  "d_ararasa": 4.56,
+  "rating": "4.9",
+  "lat": -6.2443767,
+  "lng": 106.653103,
+  "info": "Informa Electronics Living World Alam Sutera | 4.9 | Electronics store \u00b7 \ue934 \u00b7 Living World "
+ },
+ {
+  "brand": "Informa",
+  "name": "PT. Informa Teknologi Indonesia",
+  "d_bsdplaza": 3.1,
+  "d_ararasa": 1.69,
+  "rating": "4.0",
+  "lat": -6.297052,
+  "lng": 106.6409752,
+  "info": "PT. Informa Teknologi Indonesia | 4.0 | Corporate office \u00b7 PJ3R+59H | Open \u00b7 Closes 6\u202fPM"
+ },
+ {
+  "brand": "Informa",
+  "name": "Musholla informa",
+  "d_bsdplaza": 2.78,
+  "d_ararasa": 0.33,
+  "rating": null,
+  "lat": -6.2850836,
+  "lng": 106.6382082,
+  "info": "Musholla informa | No reviews | Mosque \u00b7 QBIG BSD, Jl. Lengkong Kulon Jl. Raya Pagedangan "
+ },
+ {
+  "brand": "Informa",
+  "name": "Jl. Alam Sutera Boulevard No.Kav. 21 Lt 1 Depan Informa",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.58,
+  "rating": null,
+  "lat": -6.2443876,
+  "lng": 106.653631,
+  "info": "Jl. Alam Sutera Boulevard No.Kav. 21 Lt 1 Depan Informa | No reviews | Pakulonan | Kec. Se"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 3.85,
+  "d_ararasa": 4.35,
+  "rating": "4.5",
+  "lat": -6.3139394,
+  "lng": 106.6604612,
+  "info": "MR.DIY | 4.5 | Home improvement store \u00b7 Jl. Raya Serpong | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 0.02,
+  "d_ararasa": 2.85,
+  "rating": "4.4",
+  "lat": -6.2795843,
+  "lng": 106.662886,
+  "info": "MR.DIY | 4.4 | Home improvement store \u00b7 BSD Plaza Lantai 1, Jl. Pahlawan Seribu No.Sektor "
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 5.22,
+  "d_ararasa": 7.28,
+  "rating": "4.7",
+  "lat": -6.3135062,
+  "lng": 106.6951602,
+  "info": "MR.DIY | 4.7 | Home improvement store \u00b7 Jl. Ciater Raya, Kel Jl. Mekar Jaya No.48 | Open \u00b7"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 5.14,
+  "d_ararasa": 7.85,
+  "rating": "4.9",
+  "lat": -6.2584689,
+  "lng": 106.7041589,
+  "info": "MR.DIY | 4.9 | Home improvement store \u00b7 Jl. Jombang Raya No.59 | Open \u00b7 Closes 10\u202fPM"
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 6.29,
+  "rating": "4.9",
+  "lat": -6.2402286,
+  "lng": 106.675328,
+  "info": "MR.DIY | 4.9 | Home improvement store \u00b7 Transmart Graha Bintaro, Jl. Boulevard Graha Raya "
+ },
+ {
+  "brand": "MR_DIY",
+  "name": "MR.DIY",
+  "d_bsdplaza": 7.7,
+  "d_ararasa": 4.86,
+  "rating": "4.3",
+  "lat": -6.2866636,
+  "lng": 106.5934874,
+  "info": "MR.DIY | 4.3 | Home improvement store \u00b7 Jl. Raya Legok - Karawaci No.KM 27 | Open \u00b7 Closes"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Keramik & Granite Mitra10 Gading Serpong",
+  "d_bsdplaza": 5.1,
+  "d_ararasa": 3.69,
+  "rating": "5.0",
+  "lat": -6.2508594,
+  "lng": 106.6266139,
+  "info": "Keramik & Granite Mitra10 Gading Serpong | 5.0 | Building materials store \u00b7 Jl. Boulevard "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Gading Serpong",
+  "d_bsdplaza": 5.16,
+  "d_ararasa": 3.73,
+  "rating": "4.5",
+  "lat": -6.2506212,
+  "lng": 106.626154,
+  "info": "Mitra10 Gading Serpong | 4.5 | Building materials market \u00b7 Jl. Boulevard Raya Gading Serpo"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Danapaint Mitra10 Bintaro Jaya",
+  "d_bsdplaza": 3.36,
+  "d_ararasa": 6.14,
+  "rating": "5.0",
+  "lat": -6.2680039,
+  "lng": 106.690928,
+  "info": "Danapaint Mitra10 Bintaro Jaya | 5.0 | Hardware store \u00b7 Jl. Boulevard Bintaro Jaya No.B2-0"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 QBig BSD City",
+  "d_bsdplaza": 3.0,
+  "d_ararasa": 0.45,
+  "rating": "4.6",
+  "lat": -6.2861953,
+  "lng": 106.6364532,
+  "info": "Mitra10 QBig BSD City | 4.6 | Home improvement store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama | Open \u00b7 Clo"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Gading Serpong",
+  "d_bsdplaza": 6.22,
+  "d_ararasa": 4.75,
+  "rating": "3.0",
+  "lat": -6.243324,
+  "lng": 106.6197254,
+  "info": "Mitra10 Gading Serpong | 3.0 | Fish restaurant \u00b7 Jl. Boulevard Raya Gading Serpong, Curug "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Bintaro Jaya",
+  "d_bsdplaza": 3.33,
+  "d_ararasa": 6.11,
+  "rating": "4.3",
+  "lat": -6.2680017,
+  "lng": 106.6906377,
+  "info": "Mitra10 Bintaro Jaya | 4.3 | Home improvement store \u00b7 \ue934 \u00b7 Jl. Boulevard Bintaro Jaya No.01"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Solahart Mitra 10 QBig BSD",
+  "d_bsdplaza": 3.02,
+  "d_ararasa": 0.46,
+  "rating": "5.0",
+  "lat": -6.2863207,
+  "lng": 106.6363451,
+  "info": "Solahart Mitra 10 QBig BSD | 5.0 | Building materials store \u00b7 PJ7P+GJ BSD City, MALL QBIG "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 Head Office",
+  "d_bsdplaza": 5.1,
+  "d_ararasa": 3.7,
+  "rating": "3.7",
+  "lat": -6.250628,
+  "lng": 106.6268196,
+  "info": "Mitra10 Head Office | 3.7 | Corporate office \u00b7 \ue934 \u00b7 PJXG+PPW | Open \u00b7 Closes 5\u202fPM \u00b7 +62 21 "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mortar Instan & Beton Instan Demix Mitra10 Q-Big BSD",
+  "d_bsdplaza": 3.15,
+  "d_ararasa": 0.51,
+  "rating": null,
+  "lat": -6.2863948,
+  "lng": 106.6351579,
+  "info": "Mortar Instan & Beton Instan Demix Mitra10 Q-Big BSD | No reviews | Hardware store \u00b7 Jl. B"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "ATRIA (Mitra10 Bintaro Jaya - Tangerang)",
+  "d_bsdplaza": 3.31,
+  "d_ararasa": 6.09,
+  "rating": "4.9",
+  "lat": -6.2681071,
+  "lng": 106.6904835,
+  "info": "ATRIA (Mitra10 Bintaro Jaya - Tangerang) | 4.9 | Furniture store \u00b7 Bintaro Jaya, Mitra10 P"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Mitra10 QBig BSD",
+  "d_bsdplaza": 2.85,
+  "d_ararasa": 0.07,
+  "rating": null,
+  "lat": -6.2828969,
+  "lng": 106.6371581,
+  "info": "Mitra10 QBig BSD | No reviews | Fish restaurant \u00b7 Jl. BSD Raya Utama, Lengkong Kulon, Kec."
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Royal-Mitra 10 Serpong",
+  "d_bsdplaza": 5.23,
+  "d_ararasa": 3.83,
+  "rating": "5.0",
+  "lat": -6.249729,
+  "lng": 106.6260681,
+  "info": "Royal-Mitra 10 Serpong | 5.0 | Shopping mall \u00b7 QJ2G+4C4 | Open \u00b7 Closes 8\u202fPM"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Davies Paints Mitra10 Bintaro Jaya",
+  "d_bsdplaza": 3.29,
+  "d_ararasa": 6.07,
+  "rating": "5.0",
+  "lat": -6.268275,
+  "lng": 106.6903539,
+  "info": "Davies Paints Mitra10 Bintaro Jaya | 5.0 | Paint store \u00b7 PMJR+M4Q | Open \u00b7 Closes 10\u202fPM \u00b7 "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "ATRIA (MITRA10 Gading Serpong - Tangerang)",
+  "d_bsdplaza": 5.17,
+  "d_ararasa": 3.73,
+  "rating": "4.9",
+  "lat": -6.2506314,
+  "lng": 106.6260183,
+  "info": "ATRIA (MITRA10 Gading Serpong - Tangerang) | 4.9 | Furniture store \u00b7 Mitra10 Gading Serpon"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "PALOMA HARDWARE MITRA10 BINTARO JAYA",
+  "d_bsdplaza": 3.9,
+  "d_ararasa": 6.72,
+  "rating": "5.0",
+  "lat": -6.2714318,
+  "lng": 106.6971127,
+  "info": "PALOMA HARDWARE MITRA10 BINTARO JAYA | 5.0 | Hardware store \u00b7 Jl. Boulevard Bintaro Jaya N"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Bosch Power Tools Bintaro Jaya ( Mitra 10 )",
+  "d_bsdplaza": 3.35,
+  "d_ararasa": 6.13,
+  "rating": "5.0",
+  "lat": -6.2680618,
+  "lng": 106.6908376,
+  "info": "Bosch Power Tools Bintaro Jaya ( Mitra 10 ) | 5.0 | Hardware store \u00b7 Jl. Boulevard Bintaro"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Milan&Habitat keramik @Mitra 10 Bintaro Jaya",
+  "d_bsdplaza": 3.36,
+  "d_ararasa": 6.14,
+  "rating": null,
+  "lat": -6.2680071,
+  "lng": 106.6909103,
+  "info": "Milan&Habitat keramik @Mitra 10 Bintaro Jaya | No reviews | Building materials store \u00b7 PMJ"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "TOTO BSD MITRA10 Q BIG",
+  "d_bsdplaza": 3.04,
+  "d_ararasa": 0.47,
+  "rating": null,
+  "lat": -6.2863494,
+  "lng": 106.636099,
+  "info": "TOTO BSD MITRA10 Q BIG | No reviews | Store \u00b7 Jl. BSD Raya Utama, Lengkong Kulon, Kec. Pag"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Musholla Mitra10 Bintaro Jaya",
+  "d_bsdplaza": 3.28,
+  "d_ararasa": 6.05,
+  "rating": "5.0",
+  "lat": -6.2678168,
+  "lng": 106.6899983,
+  "info": "Musholla Mitra10 Bintaro Jaya | 5.0(3) | Mosque \u00b7 Jln AMD raya Jl. Perigi Raya No.21, RT.0"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "BOSCH HOME APPLIANCES @MITRA10 QBIG",
+  "d_bsdplaza": 2.98,
+  "d_ararasa": 0.48,
+  "rating": "5.0",
+  "lat": -6.2865713,
+  "lng": 106.6367714,
+  "info": "BOSCH HOME APPLIANCES @MITRA10 QBIG | 5.0 | Electronics store \u00b7 Mitra 10 Qbig bsd city | O"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "BOSCH HOME APLIANCE MITRA 10 BINTARO JAYA",
+  "d_bsdplaza": 3.34,
+  "d_ararasa": 6.12,
+  "rating": "5.0",
+  "lat": -6.2680409,
+  "lng": 106.690735,
+  "info": "BOSCH HOME APLIANCE MITRA 10 BINTARO JAYA | 5.0 | Electronics store \u00b7 Jl. Boulevard Bintar"
+ },
+ {
+  "brand": "Mitra10",
+  "name": "BOSCH POWER TOOLS QBIG BSD(MITRA10 QBIG BSD)",
+  "d_bsdplaza": 2.85,
+  "d_ararasa": 0.07,
+  "rating": "5.0",
+  "lat": -6.2828969,
+  "lng": 106.6371581,
+  "info": "BOSCH POWER TOOLS QBIG BSD(MITRA10 QBIG BSD) | 5.0 | Appliance store \u00b7 Jl. BSD Raya Utama "
+ },
+ {
+  "brand": "Mitra10",
+  "name": "Kredit Elekronik dan kebutuhan rumah di Mitra 10",
+  "d_bsdplaza": 3.36,
+  "d_ararasa": 6.14,
+  "rating": null,
+  "lat": -6.2680023,
+  "lng": 106.6909169,
+  "info": "Kredit Elekronik dan kebutuhan rumah di Mitra 10 | No reviews | Electronics store \u00b7 Jl. Bo"
+ },
+ {
+  "brand": "Pet_Kingdom",
+  "name": "Pet Kingdom",
+  "d_bsdplaza": 2.92,
+  "d_ararasa": 0.45,
+  "rating": "4.8",
+  "lat": -6.2863517,
+  "lng": 106.6372758,
+  "info": "Pet Kingdom | 4.8 | Pet supply store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama | Open \u00b7 Closes 10\u202fPM \u00b7 +62 "
+ },
+ {
+  "brand": "Pet_Kingdom",
+  "name": "Pet Kingdom Living World Alam Sutera [Pop-Up Store]",
+  "d_bsdplaza": 4.06,
+  "d_ararasa": 4.6,
+  "rating": "4.6",
+  "lat": -6.2441211,
+  "lng": 106.6533712,
+  "info": "Pet Kingdom Living World Alam Sutera [Pop-Up Store] | 4.6 | Pet supply store \u00b7 Living Worl"
+ },
+ {
+  "brand": "Selma",
+  "name": "SELMA FURNITURE - Living World Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.58,
+  "rating": "5.0",
+  "lat": -6.2443876,
+  "lng": 106.653631,
+  "info": "SELMA FURNITURE - Living World Alam Sutera | 5.0 | Millwork shop \u00b7 Living World Alam Suter"
+ },
+ {
+  "brand": "Selma",
+  "name": "selma dinamika kreasindo",
+  "d_bsdplaza": 1.09,
+  "d_ararasa": 3.92,
+  "rating": null,
+  "lat": -6.2793159,
+  "lng": 106.6725957,
+  "info": "selma dinamika kreasindo | No reviews | Housing development \u00b7 PMCF+738, Jl. Lengkong Karya"
+ },
+ {
+  "brand": "Super_Indo",
+  "name": "Super Indo BSD City",
+  "d_bsdplaza": 2.87,
+  "d_ararasa": 0.18,
+  "rating": "4.6",
+  "lat": -6.2807198,
+  "lng": 106.6368499,
+  "info": "Super Indo BSD City | 4.6 | Supermarket \u00b7 JL. BSD Raya Utama. Kel. Lengkong Kulon. Kec. Pa"
+ },
+ {
+  "brand": "Super_Indo",
+  "name": "Super Indo",
+  "d_bsdplaza": 1.87,
+  "d_ararasa": 3.73,
+  "rating": "4.5",
+  "lat": -6.2953255,
+  "lng": 106.6683594,
+  "info": "Super Indo | 4.5 | Supermarket \u00b7 \ue934 \u00b7 CBD Lot VII B, BSD City, Jl. Pahlawan Seribu | Open \u00b7"
+ },
+ {
+  "brand": "Super_Indo",
+  "name": "Super Indo Bez Plaza",
+  "d_bsdplaza": 5.24,
+  "d_ararasa": 3.2,
+  "rating": "4.5",
+  "lat": -6.2592402,
+  "lng": 106.6198674,
+  "info": "Super Indo Bez Plaza | 4.5 | Supermarket \u00b7 \ue934 \u00b7 Jl. Gading Serpong Boulevard | Open \u00b7 Close"
+ },
+ {
+  "brand": "Super_Indo",
+  "name": "Super Indo Bumi Serpong Damai",
+  "d_bsdplaza": 0.01,
+  "d_ararasa": 2.85,
+  "rating": "4.3",
+  "lat": -6.2793683,
+  "lng": 106.662855,
+  "info": "Super Indo Bumi Serpong Damai | 4.3 | Supermarket \u00b7 \ue934 \u00b7 BSD Plaza, Tangerang, Bumi Serpong"
+ },
+ {
+  "brand": "Super_Indo",
+  "name": "Super Indo Villa Melati Mas",
+  "d_bsdplaza": 1.22,
+  "d_ararasa": 2.82,
+  "rating": "4.4",
+  "lat": -6.2690818,
+  "lng": 106.6590345,
+  "info": "Super Indo Villa Melati Mas | 4.4 | Supermarket \u00b7 \ue934 \u00b7 Jl. Villa Melati Mas Raya | Open \u00b7 C"
+ },
+ {
+  "brand": "Toys_Kingdom",
+  "name": "Toys Kingdom QBig",
+  "d_bsdplaza": 2.86,
+  "d_ararasa": 0.37,
+  "rating": "4.9",
+  "lat": -6.2855622,
+  "lng": 106.6375896,
+  "info": "Toys Kingdom QBig | 4.9 | Toy store \u00b7 \ue934 \u00b7 Jl. BSD Raya Utama No.05 QBIG Lt. G-03 | Open \u00b7 "
+ },
+ {
+  "brand": "Toys_Kingdom",
+  "name": "Toys Kingdom Alam Sutera",
+  "d_bsdplaza": 4.02,
+  "d_ararasa": 4.53,
+  "rating": "4.7",
+  "lat": -6.2446339,
+  "lng": 106.6529584,
+  "info": "Toys Kingdom Alam Sutera | 4.7 | Toy store \u00b7 \ue934 \u00b7 Living World Mall, Jl. Alam Sutera Boulev"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Transmart Graha Raya",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.28,
+  "rating": "4.4",
+  "lat": -6.2403733,
+  "lng": 106.6753436,
+  "info": "Transmart Graha Raya | 4.4 | Shopping mall \u00b7 \ue934 \u00b7 Jl. Boulevard Graha Raya | Open \u00b7 Closes "
+ },
+ {
+  "brand": "Transmart",
+  "name": "CGV Transmart Graha Bintaro",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 6.31,
+  "rating": "4.5",
+  "lat": -6.2403565,
+  "lng": 106.675701,
+  "info": "CGV Transmart Graha Bintaro | 4.5 | Movie theater \u00b7 \ue934 \u00b7 Transmart Graha Raya Bintaro, Jl. "
+ },
+ {
+  "brand": "Transmart",
+  "name": "electronicPRO @Transmart ITC BSD",
+  "d_bsdplaza": 0.75,
+  "d_ararasa": 3.01,
+  "rating": "4.6",
+  "lat": -6.2859751,
+  "lng": 106.66428,
+  "info": "electronicPRO @Transmart ITC BSD | 4.6 | Electronics store \u00b7 Jl. Pahlawan Seribu No.1 | Op"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Solaria Transmart Graha Raya",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 6.29,
+  "rating": "4.5",
+  "lat": -6.2403523,
+  "lng": 106.6755266,
+  "info": "Solaria Transmart Graha Raya | 4.5 | Restaurant \u00b7 \ue934 \u00b7 Solaria Transmart Carrefour Graha Bi"
+ },
+ {
+  "brand": "Transmart",
+  "name": "KidCity Transmart Graha Raya",
+  "d_bsdplaza": 4.55,
+  "d_ararasa": 6.27,
+  "rating": "4.4",
+  "lat": -6.2404301,
+  "lng": 106.6753136,
+  "info": "KidCity Transmart Graha Raya | 4.4 | Children's amusement center \u00b7 \ue934 \u00b7 QM5G+R4G | Open \u00b7 C"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Wendy's - Transmart Graha Raya",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.3,
+  "rating": "4.0",
+  "lat": -6.2404905,
+  "lng": 106.6757067,
+  "info": "Wendy's - Transmart Graha Raya | 4.0 | Fast food restaurant \u00b7 Transmart Graha Bintaro, Jl."
+ },
+ {
+  "brand": "Transmart",
+  "name": "electronicPRO @Transmart Graha Bintaro",
+  "d_bsdplaza": 5.11,
+  "d_ararasa": 6.85,
+  "rating": "5.0",
+  "lat": -6.2362456,
+  "lng": 106.6784911,
+  "info": "electronicPRO @Transmart Graha Bintaro | 5.0 | Electronics store \u00b7 Jl. Boulevard Graha Ray"
+ },
+ {
+  "brand": "Transmart",
+  "name": "URmango - Transmart Graha Raya Bintaro",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.33,
+  "rating": "4.4",
+  "lat": -6.2407359,
+  "lng": 106.6764046,
+  "info": "URmango - Transmart Graha Raya Bintaro | 4.4 | Juice shop \u00b7 Transmart Graha Bintaro Level "
+ },
+ {
+  "brand": "Transmart",
+  "name": "O'crepes Transmart Graha Bintaro",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.28,
+  "rating": "5.0",
+  "lat": -6.240469,
+  "lng": 106.6755432,
+  "info": "O'crepes Transmart Graha Bintaro | 5.0 | Deli \u00b7 Transmart Graha Bintaro, Jl. Boulevard Gra"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Puyo Silky Desserts - Transmart Graha Raya",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.27,
+  "rating": "4.5",
+  "lat": -6.2402991,
+  "lng": 106.6752176,
+  "info": "Puyo Silky Desserts - Transmart Graha Raya | 4.5 | Dessert shop \u00b7 Jl. Boulevard Graha Raya"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Musholla KidCity, Transmart Graha Raya Bintaro Lantai 3",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.29,
+  "rating": "3.5",
+  "lat": -6.2404268,
+  "lng": 106.6756016,
+  "info": "Musholla KidCity, Transmart Graha Raya Bintaro Lantai 3 | 3.5(2) | Mosque \u00b7 QM5G+R6H | Tem"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Teh Kotjok - Transmart Graha Raya",
+  "d_bsdplaza": 4.56,
+  "d_ararasa": 6.29,
+  "rating": "5.0",
+  "lat": -6.2404004,
+  "lng": 106.6754921,
+  "info": "Teh Kotjok - Transmart Graha Raya | 5.0 | Tea house \u00b7 Transmart Graha Raya, Jl. Boulevard "
+ },
+ {
+  "brand": "Transmart",
+  "name": "Optik Melawai - Kacamata & Softlens - Transmart Graha Bintaro",
+  "d_bsdplaza": 4.57,
+  "d_ararasa": 6.29,
+  "rating": "4.9",
+  "lat": -6.2403899,
+  "lng": 106.675573,
+  "info": "Optik Melawai - Kacamata & Softlens - Transmart Graha Bintaro | 4.9 | Optician \u00b7 \ue934 \u00b7 Trans"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Mushola B1 TransMart GrahaRaya",
+  "d_bsdplaza": 4.53,
+  "d_ararasa": 6.26,
+  "rating": null,
+  "lat": -6.2407064,
+  "lng": 106.6754429,
+  "info": "Mushola B1 TransMart GrahaRaya | No reviews | Mosque \u00b7 QM5G+P58 | \ue52e"
+ },
+ {
+  "brand": "Transmart",
+  "name": "Transmart ITC BSD",
+  "d_bsdplaza": 0.78,
+  "d_ararasa": 3.06,
+  "rating": "4.3",
+  "lat": -6.2861697,
+  "lng": 106.6646964,
+  "info": "Transmart ITC BSD | 4.3 | Shopping mall \u00b7 \ue934 \u00b7 Taman Perkantoran I, Jl. Pahlawan Seribu | P"
+ }
+]

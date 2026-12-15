@@ -1,0 +1,26 @@
+{
+ "BSD Plaza": {
+  "n": 82,
+  "counts": {
+   "Kids & Entertainment": 5,
+   "F&B": 48,
+   "Fashion": 9,
+   "Grocery/Supermarket": 1,
+   "Electronics/Gadget": 4,
+   "Health & Beauty": 4,
+   "Home & Living": 2,
+   "Services": 7,
+   "Other": 2
+  }
+ },
+ "Ararasa BSD": {
+  "n": 15,
+  "counts": {
+   "F&B": 7,
+   "Health & Beauty": 3,
+   "Kids & Entertainment": 1,
+   "Education/Courses": 3,
+   "Services": 1
+  }
+ }
+}

@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');
+const q=process.argv[2]; const out=process.argv[3];
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900},locale:'en-US'});
+await p.goto('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)+'&hl=en',{timeout:60000});
+await p.waitForTimeout(5000);
+const url=p.url();
+const txt=await p.evaluate(()=>document.querySelector('div[role=main]')?.innerText||document.body.innerText);
+const tabs=await p.$$eval('button[role=tab]',els=>els.map(e=>e.innerText));
+console.log(JSON.stringify({q,url,tabs,txt:txt.slice(0,2500)}));
+await p.screenshot({path:out});
+await b.close();})();
