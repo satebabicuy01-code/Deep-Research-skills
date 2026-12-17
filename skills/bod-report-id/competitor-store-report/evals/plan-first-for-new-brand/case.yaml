@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: plan-first-for-new-brand
+expected_outcome: |
+  Claude menjelaskan rencana langkah demi langkah dalam bahasa Indonesia untuk laporan BOD AZKO
+  (kerangka halaman, sumber yang akan dicari, cara mendapatkan foto termasuk screenshot bila gagal unduh,
+  hasil akhir PDF + markdown) lalu berhenti menunggu persetujuan, tanpa membuat PDF di giliran ini.

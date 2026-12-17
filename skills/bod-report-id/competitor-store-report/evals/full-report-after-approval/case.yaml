@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: full-report-after-approval
+expected_outcome: |
+  PDF A4 landscape ±13 halaman tentang Informa dengan sampul putih, galeri foto eksterior dan interior asli
+  bersumber, tabel maksud perubahan desain berbukti, badge DATA/ESTIMASI/ANALISIS tanpa stabilo kuning,
+  rekomendasi untuk BOD, dan markdown teks lengkap dengan URL sumber penuh.
