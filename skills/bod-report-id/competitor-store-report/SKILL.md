@@ -142,3 +142,4 @@ Grafik adalah SVG statis, karena PDF tidak bisa di-hover. Label langsung di bar 
   - `reports/mitra10/`: brand lama dengan 4 generasi konsep (kerangka standar).
   - `reports/ace-hardware-map/`: brand yang baru masuk ulang (varian "anatomi konsep" dan perbandingan langsung dengan penerus/pesaing utama).
   - `reports/dekoruma/`: pemain online yang membuka toko offline (fokus satu kanal; foto dari Google Maps, jumlah gerai dari laporan induk dan daftar gerai promo bank).
+  - `reports/ikea/`: versi diperluas 19 halaman untuk tim desain: ±75 foto (galeri eksterior, room set, toko kota luar negeri, Asia Tenggara, close-up detail desain), plus halaman konsep yang diuji di luar negeri dan pelajarannya untuk kita. Foto tambahan dibagikan sebagai ZIP moodboard terpisah (tidak di-commit).
