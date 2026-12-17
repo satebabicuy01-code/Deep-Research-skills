@@ -141,3 +141,4 @@ Grafik adalah SVG statis, karena PDF tidak bisa di-hover. Label langsung di bar 
 - Contoh nyata hasil skill ini di repo `deep-research-skills` (PDF + markdown):
   - `reports/mitra10/`: brand lama dengan 4 generasi konsep (kerangka standar).
   - `reports/ace-hardware-map/`: brand yang baru masuk ulang (varian "anatomi konsep" dan perbandingan langsung dengan penerus/pesaing utama).
+  - `reports/dekoruma/`: pemain online yang membuka toko offline (fokus satu kanal; foto dari Google Maps, jumlah gerai dari laporan induk dan daftar gerai promo bank).
