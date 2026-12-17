@@ -20,9 +20,19 @@ for line in open(lst):
     tag, url = line.split("|", 1)
     try:
         r = requests.get(url, headers=H, timeout=30)
-        s = BeautifulSoup(r.text, "html.parser")
     except Exception as e:
         print("ERR page", tag, e); continue
+    if r.headers.get("content-type", "").startswith("image/"):
+        # URL gambar langsung (mis. daftar dari gmaps_photos.js): simpan apa adanya dengan nama = tag.
+        try:
+            im = Image.open(io.BytesIO(r.content)); im.load()
+        except Exception as e:
+            print("ERR img", tag, e); continue
+        fn = f"{tag}.jpg"
+        im.convert("RGB").save(os.path.join(out, fn), quality=90)
+        man.write(f"{fn}\t{tag}\t{url}\t{url}\t{im.size}\n"); man.flush()
+        print(tag, "->", fn, im.size); continue
+    s = BeautifulSoup(r.text, "html.parser")
     cands = []
     for m in s.find_all("meta", attrs={"property": "og:image"}):
         cands.append((m.get("content"), "og"))
