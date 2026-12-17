@@ -39,6 +39,13 @@ Penyesuaian kerangka:
 - Untuk brand privat tanpa laporan keuangan, halaman 10 diganti estimasi kualitatif atau dihapus.
 - Untuk brand dengan sedikit toko atau sejarah pendek, galeri boleh 8 foto (2 baris), tetapi jangan kurang dari 4 foto per generasi yang dibahas.
 
+**Varian: brand baru masuk atau baru masuk ulang** (mis. Ace Hardware di bawah MAP, 2026). Belum ada generasi konsep, jadi:
+- Hal. 3 berisi kronologi peluncuran (grafik gerai per bulan + tabel gerai: buka, lokasi) dan kotak konteks sejarah merek sebelumnya.
+- Hal. 4 menjadi **anatomi konsep**: 8 `anat_card` dalam `grid("1fr 1fr 1fr 1fr", ..., gap=10)` (fasad, identitas/logo, ambang masuk, plafon & lampu, fixture, signage zona, brand bay, konter layanan), lalu tabel compact "perbedaan antar gerai".
+- Galeri diurutkan per gerai, bukan per tahun. Satu foto boleh tangkapan layar toko online.
+- Hal. 8 menjadi **perbandingan langsung** 3 kolom (brand ini vs pesaing utama vs versi lama merek), masing-masing 2 foto `h=112`, lalu tabel elemen (warna, fasad, janji merek, fixture, ekosistem, skala).
+- Hal. 10 hampir seluruhnya ESTIMASI (ilustrasi omzet dan payback) karena data per merek jarang diungkap.
+
 Batas muat per halaman (A4 landscape, Inter):
 - Tabel maksud desain: maksimal 8 baris.
 - Galeri: 12 foto dengan h=128.
@@ -132,7 +139,9 @@ Urutan cara mendapatkan foto:
 1. **Unduh langsung.** Jalankan `grab_images.py` dengan daftar `tag|url` (og:image + gambar artikel ≥400×250). Pakai tag yang menyebut tahun dan toko, mis. `e2019_solo` atau `i2022_cibubur`.
 2. **Bila gagal** (hotlink diblokir, galeri JS, lazy-load), ambil screenshot: `screenshot.js URL out.png` (daftar gambar besar), lalu `--img N` atau `--sel "css"`, lalu potong dengan `prep_photo.py --crop`.
 3. **Poster resmi atau feed media sosial**: screenshot, lalu crop bagian fasad. Beri tahu user bila hasilnya beresolusi rendah.
-4. **Sumber lain** bila tetap tidak ada: Google Maps / Street View (screenshot), video YouTube grand opening (screenshot frame), arsip `web.archive.org`.
+4. **Google Maps (foto pengunjung)** untuk toko yang masih beroperasi: `gmaps_photos.js` lalu `grab_images.py` dengan `_list.txt` (resolusi 1600×1200). Sering lebih lengkap daripada media, terutama untuk toko baru. Cek `_panel.png`: kueri yang terlalu umum bisa membuka mal-nya, bukan tokonya.
+5. **Sumber lain** bila tetap tidak ada: Street View (screenshot), video YouTube grand opening (screenshot frame), arsip `web.archive.org`.
+- Foto media tanpa keterangan lokasi yang jelas (mis. fasad yang tidak cocok dengan foto gerai mana pun) jangan dipakai sebagai bukti desain gerai tertentu.
 
 Lalu pilih dan siapkan foto:
 - **Kurasi**: buat lembar kontak dengan `contact_sheet.py`, lalu lihat gambarnya. Buang foto yang tidak relevan, seperti gambar iklan, thumbnail artikel lain, atau foto orang tanpa toko.

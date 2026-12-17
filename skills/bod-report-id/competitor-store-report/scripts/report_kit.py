@@ -26,7 +26,9 @@ TXT = "#1d1d1f"; MUTED = "#5b6470"; GRID = "#e7e7e7"; AXIS = "#c2c2c2"
 
 
 def esc(s):
-    return html.escape(str(s), quote=True)
+    """Escape teks untuk HTML/SVG. Entitas yang sudah ditulis (mis. '&amp;') tidak di-escape dua kali,
+    jadi label boleh ditulis 'A & B' maupun 'A &amp; B'."""
+    return html.escape(html.unescape(str(s)), quote=True)
 
 
 def num_id(v):
@@ -195,6 +197,13 @@ def gen_cards(gens):
     return (f'<div class="gens" style="grid-template-columns:repeat({n},1fr)">' + "".join(
         f'<div class="gen"><div class="gk">{k}</div><h4>{t}</h4>{bullets(pts)}'
         f'<div class="why">{badge("AN")} {why}</div></div>' for k, t, pts, why in gens) + "</div>")
+
+
+def anat_card(img, title, text, h=96, pos=None):
+    """Kartu anatomi konsep: foto kecil + judul elemen + 1–2 kalimat. Pakai 8 kartu dalam grid("1fr 1fr 1fr 1fr")
+    untuk brand baru yang belum punya generasi konsep (fasad, identitas, ambang, plafon, fixture, signage, brand bay, layanan)."""
+    return ('<div class="card" style="padding:8px 10px">' + photo(img, title, "", h=h, pos=pos)
+            + f'<div class="mini" style="margin-top:4px">{text}</div></div>')
 
 
 def intent_table(rows):

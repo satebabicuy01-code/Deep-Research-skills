@@ -8,7 +8,7 @@ Membuat laporan PDF untuk BOD (A4 landscape, ±13 halaman) tentang satu brand ri
 - analisis **maksud** di balik perubahan desain;
 - format toko, merchandise, capex, persaingan & SWOT, rekomendasi.
 
-Hasilnya PDF ditambah markdown teks lengkap. Contoh hasil: `reports/mitra10/`.
+Hasilnya PDF ditambah markdown teks lengkap. Contoh hasil: `reports/mitra10/` (brand lama, 4 generasi konsep) dan `reports/ace-hardware-map/` (brand yang baru masuk ulang).
 
 Pasang di Claude Code:
 

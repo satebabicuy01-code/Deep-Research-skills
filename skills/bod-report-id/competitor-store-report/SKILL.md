@@ -72,6 +72,9 @@ Alat bantu (semua di `scripts/`):
 - `python3 -I fetch_article.py URL [maxchars] [rawdir]`: judul, meta, teks, daftar gambar.
 - `node page_text.js URL [shot.png]`: untuk halaman yang teksnya dirender JavaScript, yang akan kosong lewat `fetch_article.py`.
 - `node og_meta.js URL...`: og:image, tanggal terbit, dan caption untuk banyak URL sekaligus.
+- `python3 -I shopify_catalog.py https://<domain> web/products.json [merek_sendiri,...]`: bila toko online brand memakai Shopify (cek: `https://<domain>/products.json` berisi JSON), skrip ini mengunduh seluruh katalog lalu mencetak jumlah produk, merek teratas, porsi merek sendiri, tag kategori, sebaran harga, dan produk baru per bulan. Bahan langsung untuk halaman barang jualan.
+
+Sumber yang sering terblokir (jangan buang waktu): Instagram (wajib login), sebagian situs berita di balik Cloudflare (mis. Bisnis.com), dan handle YouTube yang belum tentu ada. Cari sumber lain.
 
 Gunakan WebSearch dengan kata kunci Indonesia dan Inggris, mis. "<brand> konsep baru", "<brand> wajah baru", "<brand> grand opening toko ke-", "<brand> remodel", "<brand> capex", "<brand> gerai 2026".
 
@@ -83,14 +86,16 @@ Target dan urutan cara ada di `references/report_outline.md` §4. Ringkasnya:
    - Jalankan tanpa opsi dulu. Skrip akan mendaftar gambar besar di halaman beserta nomornya.
    - Lalu jalankan lagi dengan `--img N` (atau `--sel "css"`) untuk memotret gambar itu saja.
    - Untuk poster, feed media sosial, Google Maps, atau frame video, ambil screenshot viewport lalu potong.
-3. Buat lembar kontak dengan `python3 -I contact_sheet.py sheet.jpg 4 img_raw/*.jpg`, lalu **lihat gambarnya**. Pilih foto yang benar-benar memperlihatkan toko, dan buang foto iklan atau yang tidak relevan.
-4. Siapkan foto final: `python3 -I prep_photo.py in out [--crop x1,y1,x2,y2] [--max 1400]`, lalu simpan ke `final/img/e<tahun>_<toko>.jpg` atau `i<tahun>_<toko>.jpg`.
+3. **Untuk toko yang masih ada, Google Maps sering jadi sumber terbaik** (foto pengunjung, banyak sudut, bertanggal):
+   `node gmaps_photos.js "<brand> <mal> <kota>" img_gm/<tag>`, lalu periksa `<tag>_panel.png` (pastikan tempatnya toko itu, bukan mal), lalu `python3 -I grab_images.py img_gm/<tag>_list.txt img_gm/`. Kredit: "Google Maps, foto pengunjung".
+4. Buat lembar kontak dengan `python3 -I contact_sheet.py sheet.jpg 4 img_raw/*.jpg`, lalu **lihat gambarnya**. Pilih foto yang benar-benar memperlihatkan toko, dan buang foto iklan atau yang tidak relevan.
+5. Siapkan foto final: `python3 -I prep_photo.py in out [--crop x1,y1,x2,y2] [--max 1400]`, lalu simpan ke `final/img/e<tahun>_<toko>.jpg` atau `i<tahun>_<toko>.jpg`.
 
 Simpan sumber dan tanggal setiap foto untuk keterangannya.
 
 ### Langkah 4: Analisis
 
-Tentukan dulu 3–5 generasi konsep, lalu isi tabel **maksud perubahan desain** (6–8 baris). Metodenya ada di `references/report_outline.md` §2.
+Tentukan dulu 3–5 generasi konsep (untuk brand yang baru masuk atau baru masuk ulang, ganti dengan **anatomi satu konsep**; lihat varian di `references/report_outline.md` §1), lalu isi tabel **maksud perubahan desain** (6–8 baris). Metodenya ada di `references/report_outline.md` §2.
 
 Ini bagian yang paling dinilai user, jadi:
 - setiap baris harus punya bukti (toko + tahun + foto atau rilis);
@@ -132,4 +137,7 @@ Grafik adalah SVG statis, karena PDF tidak bisa di-hover. Label langsung di bar 
 - Playwright dan Chromium dipakai untuk render dan screenshot. Jangan menjalankan `playwright install` bila sudah tersedia.
 - Python membutuhkan `requests`, `beautifulsoup4`, dan `Pillow`.
 - `report_kit.py` tidak meng-escape HTML yang dimasukkan, supaya `<b>`, `&amp;`, dan `badge()` bisa dipakai. Escape teks mentah dari web dengan `esc()`.
-- Contoh nyata hasil skill ini: `reports/mitra10/` di repo `deep-research-skills` (PDF + markdown). Lihat untuk tingkat detail dan gaya tulisan yang diharapkan.
+- Label grafik (`hbar_chart`, `vbar_chart`, `range_chart`) di-escape otomatis dan boleh ditulis `A & B` atau `A &amp; B`; keduanya tampil benar.
+- Contoh nyata hasil skill ini di repo `deep-research-skills` (PDF + markdown):
+  - `reports/mitra10/`: brand lama dengan 4 generasi konsep (kerangka standar).
+  - `reports/ace-hardware-map/`: brand yang baru masuk ulang (varian "anatomi konsep" dan perbandingan langsung dengan penerus/pesaing utama).
